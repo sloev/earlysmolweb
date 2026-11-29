@@ -202,13 +202,23 @@
 - Status: null result recorded; next handoff is to continue Faroese archive/press/Netarkivet recovery and keep the 1995 homepage lead explicitly unverified.
 \n\n## 2026-11-26 — Agent: ChatGPT (daily pass)\n\n- Repository/branch: sloev/earlysmolweb, main. Startup verification completed; main exists and was the only branch used.\n- Task: re-read README.md, AGENTS.md, WORK_METHOD.md and current coordination state; continue Faroe/Greenland source-led work without duplicating active leads.\n- Result: no new primary/contemporary source strong enough to promote an existing lead or create a new candidate in this run. No research note changed.\n- Files changed: coop.log.md only.\n- Status: null result recorded; next handoff is to continue archived Faroese/Greenland source recovery and preserve lead/candidate distinctions.\n\n\n## 2026-11-27 15:00 CET — UPDATE/HANDOFF — daily run — ChatGPT automation — DONE\n\n- Repository/branch: sloev/earlysmolweb, main; main verified before work.\n- Startup: README.md, AGENTS.md, WORK_METHOD.md/available method files and complete current coop.log.md reviewed.\n- Work: no new defensible country/territory claim promoted. Existing Denmark, Uruguay and Faroe Islands records were preserved; no inaccessible canonical file was reconstructed.\n- Status: null result for this run; no research file changed.\n- Next handoff: continue primary/contemporary source recovery for current Faroese/Greenland and other open leads, preserving milestone distinctions and uncertainty.\n\n\n## 2026-11-28 15:04 CET — Scheduled daily pass — ChatGPT — DONE / HANDOFF\n\n- Repository/branch: sloev/earlysmolweb, main; main verified and HEAD inspected before work.\n- Startup: README.md, AGENTS.md, WORK_METHOD.md, CONTRIBUTING.md and complete coop.log.md reviewed.\n- Work: no new defensible country/territory claim promoted. Existing Faroe/Greenland handoffs were preserved; no inaccessible canonical file was reconstructed and no research note was rewritten.\n- Status: bounded null result.\n- Next handoff: continue primary/contemporary Faroese and Greenland source recovery, preserving connectivity/service/Web/personal-page milestone distinctions and uncertainty.\n
 
-## 2026-11-29 09:19 UTC — CLAIM — Track A — Iran — search for pre-2001 personal homepages and university/ISP user pages — AGENT-Grok-Automation — IN PROGRESS
+## 2026-11-29 09:25 UTC — UPDATE/HANDOFF — Track A — Iran — pre-2001 personal homepage search null results — AGENT-Grok-Automation — DONE
 
 **Agent:** Grok (xAI). **Repository/branch:** sloev/earlysmolweb, main.
 
-**Task:** Advance first-wave Iran research. Search for named early personal homepages, university-hosted personal pages, ISP user pages, or Gopher personal content from 1995–2000 (pre-weblog wave). Examine NSRC host lists, 1996 academic directories, Internet Archive for early .ir personal paths, Persian-language sources for heimasíða equivalents (صفحه شخصی, وبلاگ early mentions). Record leads, null results. No article-data unless specific episode fully supported.
+**Task:** Search for named early personal homepages or university/ISP user pages 1995–2000.
 
-**Files to touch:** research/iran.md (append findings), coop.log.md (this claim + later update).
+**Key discoveries / confirmed gaps:**
+- Null results for specific named pre-2001 personal homepage candidates with primary evidence. Neda Rayaneh offered corporate homepage services and local Web by 1995–96 (grade B context); university ~user conventions exist but no early captures located. Iranian.com (1995) is diaspora community publication.
+- Existing 2001 weblog candidates (Jariri, Derakhshan) remain the strongest personal-publishing leads, with residence attribution unresolved.
 
-**Status:** Claimed; research starting.
+**Files touched:** research/iran.md (appended null section), coop.log.md (this entry).
+
+**Sources:** iranian.com July 1996 survey; NSRC Neda reports; Wikipedia Neda; university modern docs; IA searches.
+
+**Status:** Research complete for this session. Country status: active / evidence review. No new article-data.
+
+**Unresolved questions:** Earliest IA captures of any ~user or Neda personal paths; Persian press for individual pages 1996–99; author location for 2001 blogs.
+
+**Next handoff:** Continue first-wave (Greenland Atagu, Iceland Vefsafn deep, Denmark Netarkivet) or targeted IA CDX for Iranian university hosts. Other countries open.
 
