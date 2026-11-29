@@ -506,3 +506,17 @@ Sources:
 **Classification:** institutional EARN/BITNET node and named technical contacts. This is not evidence of direct TCP/IP service, a web server, or a personal homepage. Keep the EARN connection separate from the later IPM-to-Vienna 9.6 kbps leased line reported in December 1994 and from the mid-1994 TCP/IP gateway chronology.
 
 **Next:** use the named contacts and the IREARN node to search contemporary EARN directories, list archives, gateway logs and technical discussion lists. Do not treat an institutional contact address as a personal publishing site.
+
+
+## Track A session 2026-11-29 — pre-2001 personal homepage search (null results)
+
+Searches in English and Persian for named personal homepages, ~user directories, or public_html pages from 1995–2000 associated with Iran-resident authors or local hosting produced no new specific candidates.
+
+- Neda Rayaneh (first commercial ISP, BBS from early 1994, Internet access February 1995) offered WWW homepage design/rental primarily for corporations and a local Web service; no named individual personal pages identified in contemporaneous surveys (iranian.com July 1996, NSRC reports). Grade B context for commercial hosting capability, but no personal-expression examples.
+- University ~user / public_html conventions are documented at Sharif and others, but only in modern documentation; no 1990s captures or named early personal pages located via Internet Archive or public searches.
+- Iranian.com (launched September 1995 by Jahanshah Javid, diaspora) is a community online publication, not a personal homepage; useful as a contemporary source but not a candidate for Iran-resident personal expression.
+- Null: no defensible pre-2001 personal homepage candidates with primary or strong contemporary evidence located beyond the existing 2001 weblog leads (which remain residence-unresolved).
+
+**Assessment:** Hosting infrastructure for personal pages existed by 1995–96 via Neda and universities, but surviving public evidence of ordinary individual personal publishing remains sparse for the pre-weblog period. Continue targeted IA CDX searches on university hostnames and Neda-hosted paths.
+
+**Next:** Deep CDX queries for early .ac.ir ~user paths and Neda web presence archives; Persian newspaper searches for "صفحه شخصی" 1996–1999.
