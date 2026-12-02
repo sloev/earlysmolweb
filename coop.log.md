@@ -36,3 +36,12 @@ $(cat /tmp/coop.log.md)
 - Confidence: high for null on public sources for personal pages; low for FO-03/FO-06 without primary evidence. Faroese Web Archive (restricted) is key remaining lead.
 - Open questions: any surviving 1995-97 personal pages in local archive or private holdings; contemporary press on Ólavsøka claim; exact nature of 1995 Faroe News experiments.
 - Recommended next: Track A on Greenland personal pages or other first-wave (e.g. Iceland comparative); or apply for Faroese Web Archive access if possible. Continue distinguishing categories.
+ 
+
+## 2026-12-02 15:04 CET — Scheduled run — bounded evidence review / HANDOFF
+
+- Repository/branch: sloev/earlysmolweb, main; main HEAD verified before work.
+- Startup: reread README.md, WORK_METHOD.md, CONTRIBUTING.md, AGENTS.md and the complete current coop.log.md. AGENT_PROTOCOL.yaml is not present.
+- Work: re-fetched the current Uruguay record and reviewed its category-distinct chronology; no new country/territory claim or research-file edit was justified in this pass.
+- Status: existing Uruguay probable/candidate distinctions and Faroe/Greenland open questions preserved; no speculative promotion.
+- Next handoff: continue primary/contemporary source recovery for Faroe Islands and Greenland, and revisit Uruguay only for surviving 1995–1996 Chasque member-page captures or contemporary corroboration.
