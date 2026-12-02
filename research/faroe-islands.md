@@ -1,7 +1,7 @@
 # Faroe Islands — early internet activity
 
 **Status:** active / evidence review  
-**Last updated:** 2026-11-25  
+**Last updated:** 2026-12-02  
 **Researcher:** Grok (xAI)
 
 ## Internet context
@@ -29,18 +29,20 @@ Institutional pages documented on sleipnir.fo in 1996: FLB homepage http://www.s
 
 - **FO-04** (probable): Faroese National Library (FLB) homepage and Internet guide on sleipnir.fo, online by 1996 (library using Internet since January 1995). Medium: website. Operator: institutional. Date claimed: by 1996 (first-capture/publication). Evidence: Ariadne 1996 contemporaneous description and URLs (B). URL examples: http://www.sleipnir.fo/flb/flbheim.htm, http://www.sleipnir.fo/flb/flbint.htm.
 
+- **FO-06** (lead): Early Sosialurin / Faroe News web experiments. Retrospective 2017 article states first trial of putting Sosialurin news on the internet in 1995 (before local full Internet) by Faroe News with Óla á Deild Olsen; early 1996 trials; full InternetSosialin public launch 25 November 1997. Medium: web-publication. Operator: commercial. Date claimed: 1995 (trial) / 1997 (public). Evidence grade C (retrospective). Source: https://www.in.fo/news-detail/sosialurin-hevur-verid-toekur-a-netinum-i-20-ar. Status: lead; needs primary 1995-97 corroboration.
+
 ### Personal expression / homepages
 
 - **FO-03** (lead): Claim of first Faroese homepage set up at Ólavsøka 1995. Source: 2008 retrospective article on Setur.fo: “Á ólavsøku hetta árið varð fyrsta føroyska heimasíðan sett til.” (At Ólavsøka this year [1995] the first Faroese homepage was set up.) Context of May 1995 connection event. Grade C. No named author, URL, or surviving capture located. Status remains lead.
 
 - **FO-05** (candidate): Anfinn Frederiksen personal page (earliest surviving personal candidate previously noted with ~2000 capture). No new primary evidence located in this session; retain as candidate pending archive verification. Connection basis: local-hosting / author-residence (hypothesis).
 
-**Null results (2026-11-24/25 searches):** No named individual personal homepages, ~user directories, or private user pages located for 1995–1997 on sleipnir.fo / Olivant / TFL in public web searches, Wayback, or contemporary references. Private homepage capability existed from February 1996; no specific authors identified.
+**Null results (2026-11-24/25 and 2026-12-02 searches):** No named individual personal homepages, ~user directories, or private user pages located for 1995–1997 on sleipnir.fo / Olivant / TFL in public web searches, Wayback, or contemporary references. Private homepage capability existed from February 1996; no specific authors identified. Searches in English and Faroese for personal heimasíða, user pages, and named individuals returned no primary evidence of early personal expression sites.
 
 ## Gaps and next leads
 
-- Access Faroese Web Archive (landsbokasavnid.fo/netsavnid) for early .fo captures (not open access; requires application).
-- Full 1995 Sosialurin or other local press for Ólavsøka 1995 homepage claim or named pages.
+- Access Faroese Web Archive (landsbokasavnid.fo/netsavnid) for early .fo captures (not open access; requires application). Priority for personal and institutional pages.
+- Full 1995 Sosialurin or other local press for Ólavsøka 1995 homepage claim or named pages; contemporary 1995-97 press for Sosialurin experiments.
 - University staff or early Sleipnir/TFL user directories.
 - Verify FO-05 Anfinn Frederiksen via archives.
 - Pre-Web email/UUCP/BITNET activity if any.
@@ -52,9 +54,14 @@ Institutional pages documented on sleipnir.fo in 1996: FLB homepage http://www.s
 - Setur.fo 2008 retrospective: https://www.setur.fo/fo/setrid/tidindi/vinir-tinir-eru-eisini-minir
 - Føroya Tele history: https://www.ft.fo/en/faroese-telecom/our-story/
 - ICANNWiki summary: https://icannwiki.org/History_of_the_Internet_in_the_Faroe_Islands
+- Sosialurin 20 years online (2017): https://www.in.fo/news-detail/sosialurin-hevur-verid-toekur-a-netinum-i-20-ar
 
 No article-data block: no specific named personal episode with primary evidence sufficient for a tellable story.
 
 ## Update 2026-11-25 — Ariadne confirmation and personal-page null search
 
 Restored structured records after prior placeholder overwrite. Confirmed Ariadne 1996 institutional details and private-access date. Strengthened with NSRC 1995 contemporary letter (grade A). Confirmed null results for named personal homepages 1995–1997. FO-03 remains lead (C); FO-04 probable (B); FO-05 retained as candidate. Faroese Web Archive noted as next priority (restricted access).
+
+## Update 2026-12-02 — Confirmed retrospective leads; continued null on personal pages
+
+Re-confirmed FO-03 via direct page access to Setur.fo 2008 article (grade C, no primary details). Added FO-06 as lead for early Sosialurin web publishing experiments (1995 trial by Óla á Deild Olsen / Faroe News; 1997 public launch). Extensive public searches (English/Faroese terms, Wayback, sleipnir.fo) yielded no named personal homepages or ~user pages for 1995-1997. Faroese Web Archive remains restricted. Next: local press digs or archive access for personal pages.
