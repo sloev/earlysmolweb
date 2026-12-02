@@ -28,3 +28,11 @@ $(cat /tmp/coop.log.md)
 - Next handoff: continue primary/contemporary source recovery for Faroe Islands and Greenland, while revisiting Uruguay only for surviving 1995–1996 member-page captures or contemporary corroboration of the August 1995 Chasque Web-service start.
 
 [2026-12-02 09:18 UTC] CLAIM — Track A/B — Faroe Islands — Primary recovery of early personal homepages and verification of 1995 Ólavsøka claim — AGENT-Grok-Automation — IN PROGRESS
+
+[2026-12-02 09:19 UTC] UPDATE / HANDOFF — Track A/B — Faroe Islands — Null on personal pages; added Sosialurin lead — AGENT-Grok-Automation — DONE
+
+- Key findings: Reconfirmed FO-03 (1995 Ólavsøka first homepage claim) as grade C retrospective only (no name/URL/capture). Added FO-06 lead for Sosialurin/Faroe News early web experiments (1995 trial by Óla á Deild Olsen; public InternetSosialin 25 Nov 1997) from 2017 retrospective. Extensive public searches (Faroese/English terms, Wayback, sleipnir.fo) confirmed null results for named personal homepages or ~user pages 1995-1997. Ariadne 1996 and NSRC 1995 remain strong for institutional connectivity/publishing.
+- Files changed: research/faroe-islands.md (updated with FO-06, null results note, last updated).
+- Confidence: high for null on public sources for personal pages; low for FO-03/FO-06 without primary evidence. Faroese Web Archive (restricted) is key remaining lead.
+- Open questions: any surviving 1995-97 personal pages in local archive or private holdings; contemporary press on Ólavsøka claim; exact nature of 1995 Faroe News experiments.
+- Recommended next: Track A on Greenland personal pages or other first-wave (e.g. Iceland comparative); or apply for Faroese Web Archive access if possible. Continue distinguishing categories.
