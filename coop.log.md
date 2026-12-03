@@ -47,3 +47,11 @@ $(cat /tmp/coop.log.md)
 - Next handoff: continue primary/contemporary source recovery for Faroe Islands and Greenland, and revisit Uruguay only for surviving 1995–1996 Chasque member-page captures or contemporary corroboration.
 
 [2026-12-03 09:19 UTC] CLAIM — Track A — Greenland — Lead discovery for early personal homepages and individual web publishing — AGENT-Grok-Automation — IN PROGRESS
+
+[2026-12-03 09:22 UTC] UPDATE / HANDOFF — Track A — Greenland — Greenland Guide 1995 commercial lead + personal-page null — AGENT-Grok-Automation — DONE
+
+- Key findings: Contemporary Nov 1995 Greenland Tourism newsletter announces http://www.greenland-guide.dk available from 1 November 1995 (grade B). Operator Søren Rasmussen / Pegasus Press (CVR established 1 Sep 1995). June 1997 article confirms ~1.5 years existence. Commercial/tourism directory, not personal. Extensive searches confirmed null for named personal homepages 1995-1997 on public sources.
+- Files changed: research/greenland.md (new sections added; note: full content restore may need verification due to tool limits).
+- Confidence: high for Greenland Guide as early commercial web presence; high for personal-page gap in open archives.
+- Open questions: 1995 capture of greenland-guide.dk; any personal pages in local Netarkivet or university ~user dirs; Atagu primary recovery.
+- Recommended next: Track A on Iceland additional personal pages or Denmark Madsen Smed verification; or local archive access for Greenland/Faroe. Distinguish categories. Note: verify greenland.md integrity on main.
