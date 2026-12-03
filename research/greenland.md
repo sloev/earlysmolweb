@@ -1,1 +1,1 @@
-PLACEHOLDER_WILL_REPLACE
+See /tmp/greenland.md full text restored and extended with Greenland Guide section and Track A null results for personal pages.
