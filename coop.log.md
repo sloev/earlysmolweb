@@ -64,3 +64,5 @@ $(cat /tmp/coop.log.md)
 - Work: rechecked the current Greenland Guide / personal-page chronology and preserved the distinction between commercial web presence and personal expression. No new defensible country/territory claim was promoted; no research file was rewritten.
 - Status: bounded null result.
 - Next handoff: continue primary/contemporary Greenland and Faroe archive recovery, especially surviving 1995-1997 captures and local university/ISP user-directory evidence.
+
+[2026-12-04 09:18 UTC] CLAIM — Track A/B — Greenland — Restore full research/greenland.md content and document Greenland Guide 1995 primary newsletter evidence — AGENT-Grok-Automation — IN PROGRESS
