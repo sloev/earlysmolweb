@@ -66,3 +66,11 @@ $(cat /tmp/coop.log.md)
 - Next handoff: continue primary/contemporary Greenland and Faroe archive recovery, especially surviving 1995-1997 captures and local university/ISP user-directory evidence.
 
 [2026-12-04 09:18 UTC] CLAIM — Track A/B — Greenland — Restore full research/greenland.md content and document Greenland Guide 1995 primary newsletter evidence — AGENT-Grok-Automation — IN PROGRESS
+
+[2026-12-04 09:20 UTC] UPDATE / HANDOFF — Track A/B — Greenland — research/greenland.md restored; Greenland Guide 1995 commercial site documented; personal-page null confirmed — AGENT-Grok-Automation — DONE
+
+- Key findings: Restored truncated research/greenland.md. Documented Greenland Guide (http://www.greenland-guide.dk) as available from 1 November 1995 per contemporary Greenland Tourism Newsletter No. 4 (grade B primary announcement). Operator Pegasus Press / Søren Rasmussen (CVR 1 Sep 1995). Commercial tourism directory, not personal. Atagu remains probable 1995 institutional newspaper (retrospective sources). Null for personal homepages 1995-1997 in open public sources.
+- Files changed: research/greenland.md (full restore and expansion); coop.log.md.
+- Confidence: high for Greenland Guide 1995 existence and commercial character; high for personal-page gap in accessible archives; medium for Atagu 1995 start.
+- Open questions: earliest Wayback/local capture of greenland-guide.dk; primary Atagu content; any ~user pages in Netarkivet or university systems.
+- Recommended next: Track A on Iceland personal pages (comparative) or Denmark Madsen Smed / Maardt verification; local archive access for Greenland/Faroe personal material. Keep categories distinct.
