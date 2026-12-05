@@ -85,3 +85,11 @@ $(cat /tmp/coop.log.md)
 - Next handoff: continue primary/contemporary recovery for Greenland/Faroe and revisit Uruguay only for surviving 1995–1996 Chasque captures or corroboration. Keep lead/candidate/probable/verified labels explicit.
 
 [2026-12-05 09:16 UTC] CLAIM — Track B — Denmark — Strengthen evidence for Madsen Smed family homepage (Nov 1995) and Michael Maardt / knowware.dk personal publishing site — AGENT-Grok-Automation — IN PROGRESS
+
+[2026-12-05 09:18 UTC] UPDATE / HANDOFF — Track B — Denmark — Madsen Smed retrospective corroboration strengthened; Maardt status unchanged — AGENT-Grok-Automation — DONE
+
+- Key findings: Additional independent retrospective sources (Computerworld 16 Sep 2009; DR 12 Mar 2014) consistently identify Familien Madsen Smed as one of the earliest / first private Danish homepages from 1995. Status remains candidate (grade C). No primary 1995 capture or original URL recovered. Maardt / knowware.dk remains probable for early personal/publishing presence (self-reported Oct 1995 domain; Feb 1995 radio mention). Peder Madsen URL lead noted as possible related low-confidence path. No promotion to verified; no article-data block.
+- Files changed: research/denmark.md (expanded evidence for Madsen Smed; update section added); coop.log.md.
+- Confidence: high for consistency of retrospective identification of Madsen Smed; medium-low for it being the absolute earliest without primary evidence; high for Maardt's documented 1995 activity.
+- Open questions: original CompuServe or other URL for Madsen Smed; any 1995 Wayback/Netarkivet captures; DR Harddisken recording transcript for Maardt URL; connection between Peder Madsen path and Madsen Smed family.
+- Recommended next: Track A on Iceland additional personal pages via Vefsafn (1996+); or local Netarkivet/SolrWayback queries for Danish 1995 personal pages; or primary recovery for Greenland/Faroe. Keep categories distinct.
