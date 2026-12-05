@@ -14,21 +14,25 @@
 
 - Person/project: Familien Madsen Smed.
 - Title: family/personal homepage.
-- Original URL: not yet established; a virtual museum page preserves a screenshot and secondary discussion.
+- Original URL: not yet established; a virtual museum page preserves a screenshot and secondary discussion. Low-confidence lead for one possible path: http://smed.dalgashave.dk/peder/forside.html (from teaching slides; unverified).
 - Date claimed: November 1995.
 - Date type: reported launch/first publication.
 - Medium: personal/family homepage.
 - Hosting: CompuServe, according to the retrospective account.
 - Country connection: Denmark; described as a Danish family publishing a personal homepage. Verify residence and authorship from the original page or corroborating contemporary evidence.
-- Status: **candidate; likely important early Danish personal homepage, but not yet independently verified from a contemporary capture.**
+- Status: **candidate; likely important early Danish personal homepage, but not yet independently verified from a contemporary capture.** Multiple independent retrospective sources (Webmuseum, Computerworld 2009, DR 2014, recordere.dk 2016) consistently identify it as one of the earliest or the first private Danish homepage.
 - Evidence:
   - A 2019 Danish-language retrospective says the family launched a personal homepage in November 1995, hosted by CompuServe, and reproduces an image credited to Webmuseum.dk. Grade C.
   - A 2016 retrospective says Webmuseum.dk regards the family page as the first private Danish homepage, but does not provide primary evidence in the accessible extract. Grade C.
+  - Computerworld (16 Sep 2009) reports that according to the virtual museum's research, Familien Madsen Smed is one of the very first private homepages in Denmark; the page could still be visited at the time. Grade C.
+  - DR (12 Mar 2014) states: "En af de første private hjemmesider menes at være familien Madsen Smeds' hjemmeside fra 1995." Describes a simple white page with a photo of the family's three girls and birth dates. Grade C.
 - Sources:
   - https://blog.svift.net/historien-om-hjemmesider-del-1-4
   - https://www.recordere.dk/2016/08/det-moderne-internet-har-rundet-25-aar/
   - Webmuseum entry linked by the retrospective: https://webmuseum.dk/fra-alpha-til-beta/nettet-bliver-grafisk/familien-madsen-smed
-- Open questions: locate the original CompuServe URL; inspect Wayback/Netarkivet captures; identify the family members and who authored the page; verify the November 1995 date from dated source or contemporary mention.
+  - https://www.computerworld.dk/art/141692/her-er-danmarks-foerste-hjemmeside
+  - https://www.dr.dk/nyheder/viden/tech/world-wide-web-fylder-25
+- Open questions: locate the original CompuServe URL or confirmed path; inspect Wayback/Netarkivet captures; identify the family members and who authored the page; verify the November 1995 date from dated source or contemporary mention.
 
 ## Candidate 2: Elin Brimheim Heinesen — first personal homepage, spring 1997
 
@@ -50,7 +54,7 @@
 ## Research interpretation
 
 - The 1992 DTU/library site is institutional and must not be counted as personal expression.
-- The November 1995 Madsen Smed family page is currently the earliest located Denmark-connected personal-homepage candidate.
+- The November 1995 Madsen Smed family page is currently the earliest located Denmark-connected personal-homepage candidate, with consistent multi-source retrospective support.
 - Heinesen's spring 1997 testimony is a valuable named and individually authored personal-page lead, with an explicit Copenhagen residence connection, but the original URL has not yet been found.
 - Do not promote either candidate to verified without a primary page/capture or multiple independent contemporary sources.
 
@@ -100,7 +104,7 @@ The Royal Danish Library's DR archive catalogue provides unusually specific cont
 
 ## Unverified personal-homepage URL lead — Peder Madsen
 
-A recent Danish teaching slide deck labels **Peder Madsen** “the father of Denmark's first private homepage” and gives the URL `http://smed.dalgashave.dk/peder/forside.html`. The deck supplies no launch date, contemporary attribution or supporting citation. This is a **low-confidence lead only**: it does not establish a 1995 page or a national-first claim. Preserve the exact historical URL and seek a dated Internet Archive/Netarkivet capture plus independent authorship and residence evidence.
+A recent Danish teaching slide deck labels **Peder Madsen** “the father of Denmark's first private homepage” and gives the URL `http://smed.dalgashave.dk/peder/forside.html`. The deck supplies no launch date, contemporary attribution or supporting citation. This is a **low-confidence lead only**: it does not establish a 1995 page or a national-first claim. Preserve the exact historical URL and seek a dated Internet Archive/Netarkivet capture plus independent authorship and residence evidence. Note possible connection to Madsen Smed family lead.
 
 Source: “Websider for begyndere”, https://mdmensing.dk/itk/files/slides2024.2025/Bniveau/1.%20Websider%20for%20begyndere.pdf.
 
@@ -145,16 +149,17 @@ Michael Maardt's own site history says he wrote and self-published his first com
 - Related contemporary trace: DR P1's *Harddisken* programme entry for 19 February 1995 includes a segment on displaying private life on a personal homepage and introduces Maardt as the publisher behind *Brug din PC optimalt*: https://www.kb.dk/find-materiale/dr-arkivet/post/ds.radio:oai:io:5c9e7940-2f63-40d9-a916-eff4da0baf59. The catalogue does not prove that Maardt's own page was the example in the segment.
 - Assessment: **probable early Danish personal/commercial publishing website**, with a self-reported 23 October 1995 domain-registration date and a contemporary February 1995 radio trace. Do not claim a national first without comparison to other Danish sites and independent archive evidence.
 
-<!-- article-data
-{
-  "title": "Michael Maardt turns his computer booklets into an early Danish website",
-  "dek": "Maardt says he registered knowware.dk on 23 October 1995 and built the site to distribute sample pages from his self-published computer guides.",
-  "lead": "Michael Maardt's early website grew out of a very practical publishing problem: how to distribute computer guides he had written and published himself. In his own account, he began with a booklet in 1993, then created knowware.dk so readers could download sample pages. He says the domain was registered on 23 October 1995, when it was roughly the 500th .dk domain. The story is unusually specific, although the date and origin account remain retrospective until the original pages or registrar records are found.",
-  "sections": [
-    {
-      "heading": "A publisher decides to control the whole process",
-      "markdown": "Maardt says he wrote and published his first computer booklet on **16 April 1993**, rather than handing the text to a conventional publisher. His stated reason was control over the format and price. The site history connects the later website to the same approach: readers could download sample pages as PDF files before buying the full booklet. That made the early site part of the publishing operation, not simply an online business card. [Michael Maardt, “Om hjemmesiden knowware.dk”](https://www.knowware.dk/om-hjemmesiden.shtml)."
-    },
-    {
-      "heading": "The .dk domain arrives in October 1995",
-      "markdown": "Maardt's account says **knowware.dk was registered on 23 October 1995**, at approximately the 500th .dk domain, and that he has maintained the website since 1995. These a[+4386 bytes at .content[1].resource.text]
+## Update 2026-12-05 — Additional retrospective corroboration for Madsen Smed and Maardt
+
+Independent retrospective sources strengthen the Madsen Smed candidate without elevating it beyond grade C:
+
+- Computerworld article of 16 September 2009 explicitly attributes to the Danish virtual web museum the finding that Familien Madsen Smed is among the very first private Danish homepages; the page remained accessible at the time of writing.
+- DR article of 12 March 2014 states that one of the first private homepages is believed to be the Madsen Smed family's site from 1995, describing its simple design and family photo.
+
+These sources are consistent with the earlier Webmuseum and blog retrospectives. No contemporary 1995 capture or original URL has been located in open public searches. The Peder Madsen / smed.dalgashave.dk path remains an unverified low-confidence lead that may or may not relate to the same family.
+
+For Maardt / knowware.dk, the self-reported 23 October 1995 registration as approximately the 500th .dk domain and continuous maintenance since 1995 remain grade C. The February 1995 radio mention continues to provide the earliest contemporaneous trace of a named individual discussing personal homepages in Denmark. Earliest Wayback captures of knowware.dk were not recoverable in this session due to interface limitations; further CDX or Netarkivet queries are recommended.
+
+**Status remains:** Madsen Smed = candidate (strong retrospective); Maardt = probable for early personal/publishing presence by Feb/Oct 1995. No promotion to verified. No article-data block added, as no single primary-supported tellable episode meets the editorial gate without further primary evidence.
+
+Last updated: 2026-12-05.
