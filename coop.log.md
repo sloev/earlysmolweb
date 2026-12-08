@@ -21,3 +21,14 @@ $(cat /tmp/coop.log.md)
 - Recommended next: CDX API query for knowware.dk earliest captures; Netarkivet SolrWayback for Madsen Smed / CompuServe paths; targeted DR archive request for 19 Feb 1995 Harddisken; or shift to another first-wave country (e.g. Iceland Vefsafn personal pages or Uruguay Chasque member directories).
 
 ## 2026-12-08 09:25 UTC — CLAIM — Track A/B — GREENLAND — Document 1995 greennet.gl individual email evidence from Santa guest book — AGENT-Grok-Automation — IN PROGRESS
+
+## 2026-12-08 09:30 UTC — UPDATE / HANDOFF — Track A/B — GREENLAND — 1995 Mona Hansen greennet.gl email evidence — AGENT-Grok-Automation — DONE
+
+- Claimed Track A/B for Greenland: search for early individual internet use / personal expression leads.
+- Key discovery: Contemporary December 1995 Santa Claus guest book on Greenland Guide site (discmaster mirror) contains entry from Mona Hansen (15, Greenland), email mm@greennet.gl: Danish Christmas wish for a new bicycle. Grade A primary capture. Verified individual greennet.gl email use by named Greenland resident in Dec 1995 (post-pilot, pre-full public access).
+- No personal homepage associated. Status of personal websites remains null/gap in public sources. Added structured section to research/greenland.md; updated status note.
+- Files changed: research/greenland.md; coop.log.md.
+- Commits: claim 4dc4c537...; greenland update b90a06ec...
+- Confidence: high on the email evidence (primary); personal-website gap remains high-confidence for open web sources.
+- Open questions: other greennet.gl early users; any ~user pages; local press mentions; Netarkivet for Greenland.
+- Recommended next: continue Greenland for early directories or press; or shift to Iceland Vefsafn personal pages, Faroe local press, or Uruguay Chasque member directories. Or Iran/USA comparative.
