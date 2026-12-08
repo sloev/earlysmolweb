@@ -1,8 +1,8 @@
 # Greenland — early personal-web research
 
-**Status:** infrastructure and commercial web leads documented; no verified personal-site candidate yet. Atagu remains a probable 1995 institutional web-news publication. Greenland Guide is a verified early commercial tourism site from 1 November 1995.
+**Status:** infrastructure and commercial web leads documented; no verified personal-site candidate yet. Atagu remains a probable 1995 institutional web-news publication. Greenland Guide is a verified early commercial tourism site from 1 November 1995. New: contemporary evidence of named individual greennet.gl email use in December 1995.
 **Priority:** first wave.
-**Last updated:** 2026-12-04
+**Last updated:** 2026-12-08
 
 ## Internet and connectivity context
 
@@ -46,22 +46,42 @@ Extensive public searches (English/Danish/Greenlandic terms, Wayback Machine, un
 - No confirmed personal pages on early .gl hosts, university accounts, or free hosts in open archives.
 - Later personal sites (2000s) exist but fall outside the earliest window.
 
-**Status:** high-confidence gap for personal expression in currently accessible public sources. Local Netarkivet or private holdings may hold more.
+**Status:** high-confidence gap for personal expression websites in currently accessible public sources. Local Netarkivet or private holdings may hold more.
+
+## Contemporary individual communication — Mona Hansen / mm@greennet.gl (December 1995)
+
+A preserved contemporary guest-book page from the Greenland Guide Santa Claus site (December 1995) contains a message from a named Greenland resident using a greennet.gl email address:
+
+- **Person:** Mona Hansen, 15 years old, Greenland.
+- **Email:** mm@greennet.gl
+- **Date:** December 1995 (guest book entries dated 1st–24th December 1995).
+- **Medium:** email (public message via web guest book).
+- **Activity type:** communication / personal expression (Christmas wish).
+- **Message (Danish):** “Jeg ønsker mig en ny cykel, den gamle er lige blevet stjålet. hilsen Mona Hansen.”
+- **Country connection:** self-described as Greenland; local greennet.gl domain (TELE Greenland service).
+- **Status:** **verified contemporary evidence of individual internet email use** by a named Greenland resident in December 1995. Not a website or homepage.
+- **Evidence grade:** A (primary contemporary capture preserved in discmaster/textfiles mirror of early CD content: https://discmaster.textfiles.com/file/19554/Internet%20CD.iso/web/greenlnd/wwwgre~1.dk/santa/guestbk.htm).
+- **Notes:** Demonstrates that ordinary residents (here a 15-year-old) had greennet.gl email accounts and were using the public web (Greenland Guide) by December 1995, shortly after Greennet pilot and before full nationwide public access in January 1996. No associated personal homepage located.
+- **Uncertainties:** Whether Mona Hansen maintained a personal web page; exact date of her email account creation; other contemporaneous greennet.gl users.
+
+This is the earliest named individual Greenland-resident internet communication located so far. It strengthens the 1995 Greennet individual-use timeline without altering the gap on personal websites.
 
 ## Gaps and next leads
 
 1. Locate earliest Internet Archive or local capture of greenland-guide.dk (1995–96).
 2. Primary recovery of Atagu content or contemporary 1995 mentions.
-3. University or TELE Greenland ~user directories from 1996 onward.
+3. University or TELE Greenland ~user directories from 1996 onward; other greennet.gl email directories or early user lists.
 4. Local archives (Netarkivet equivalents, university collections) for personal pages.
-5. Contemporary press (Atuagagdliutit, Sermitsiaq) for mentions of individual web pages.
+5. Contemporary press (Atuagagdliutit, Sermitsiaq) for mentions of individual web pages or early users.
+6. Search for Mona Hansen or other early greennet.gl holders in later directories or local press.
 
 ## Bibliography / evidence log
 
 - Greenland Tourism Newsletter No. 4, November 1995 (discmaster mirror): announces greenland-guide.dk from 1 Nov 1995.
+- Santa Claus of Greenland Guest Book 1995 (discmaster): https://discmaster.textfiles.com/file/19554/Internet%20CD.iso/web/greenlnd/wwwgre~1.dk/santa/guestbk.htm — Mona Hansen entry.
 - NSRC Greenland reports (1995): research host connectivity.
 - CVR 18715643: Pegasus Press Greenland Guide establishment date.
 - Tusagassiuutit 2018 and Lex.dk entries on Atagu/Kamikposten.
 - Multiple Wayback captures of later greenland-guide.gl.
 
-**Researcher note:** File restored 2026-12-04 after previous tool-limit truncation. Distinctions between infrastructure, commercial publishing, institutional newspapers, and personal expression preserved.
+**Researcher note:** File restored 2026-12-04 after previous tool-limit truncation. Distinctions between infrastructure, commercial publishing, institutional newspapers, and personal expression preserved. 2026-12-08: added grade-A contemporary individual email evidence.
