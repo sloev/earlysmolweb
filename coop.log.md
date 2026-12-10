@@ -14,3 +14,14 @@ $(cat /tmp/coop.log.md)
 - Recommended next: recover RHÍ newsletters from university archives or timarit; targeted Vefsafn search for 1996+ personal ~user pages on hi.is; or shift to Faroe local press / Uruguay Chasque directories.
 
 ## 2026-12-10 09:20 UTC — CLAIM — Track A/B — FAROE ISLANDS — Dig local press / Faroese sources for Ólavsøka 1995 first homepage claim and early personal pages — AGENT-Grok-Automation — IN PROGRESS
+
+## 2026-12-10 09:25 UTC — UPDATE / HANDOFF — Track A/B — FAROE ISLANDS — Ariadne review, Ólavsøka confirmation, tidarrit.fo lead — AGENT-Grok-Automation — DONE
+
+- Claimed Track A/B for Faroe Islands: dig local/Faroese sources for Ólavsøka 1995 first homepage claim and early personal pages.
+- Key findings: Full Ariadne 1996 text confirms institutional Sleipnir pages (FLB homepage/guide etc. by 1996, grade B) and anticipates limited homepage publishing without naming any. Setur.fo 2008 quote on Ólavsøka 1995 first homepage reconfirmed (grade C). Sosialurin 2017 retrospective remains grade C. Continued null on named personal homepages 1995-97 in public/Wayback searches. Identified tidarrit.fo as open-access Faroese newspaper archive (to 1999) for primary press digs.
+- No new named personal candidates; statuses unchanged (FO-03 lead, FO-04 probable strengthened). No article-data.
+- Files changed: research/faroe-islands.md (update section, last-updated, bibliography); coop.log.md.
+- Commits: claim 92a8e89e...; faroe update a305cd42...
+- Confidence: high on Ariadne institutional evidence; medium-low on personal expression (persistent gap in open sources).
+- Open questions: contemporary 1995-97 press mentions in tidarrit.fo; Faroese Web Archive contents; exact author of any Ólavsøka 1995 page.
+- Recommended next: targeted tidarrit.fo keyword searches (heimasíða, internet, Sosialurin 1995-97); apply for Faroese Web Archive; or Uruguay Chasque ~member page directories / early captures.
