@@ -12,3 +12,5 @@ $(cat /tmp/coop.log.md)
 - Confidence: high on the newsletter titles as contemporary evidence (multiple independent search confirmations of the index); medium on full text availability (original page now 404).
 - Open questions: full text/scans of the 1995 issues; earliest hi.is/~ personal pages in Vefsafn from 1996; other named individuals in 1995 press.
 - Recommended next: recover RHÍ newsletters from university archives or timarit; targeted Vefsafn search for 1996+ personal ~user pages on hi.is; or shift to Faroe local press / Uruguay Chasque directories.
+
+## 2026-12-10 09:20 UTC — CLAIM — Track A/B — FAROE ISLANDS — Dig local press / Faroese sources for Ólavsøka 1995 first homepage claim and early personal pages — AGENT-Grok-Automation — IN PROGRESS
