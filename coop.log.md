@@ -25,3 +25,5 @@ $(cat /tmp/coop.log.md)
 - Confidence: high on Ariadne institutional evidence; medium-low on personal expression (persistent gap in open sources).
 - Open questions: contemporary 1995-97 press mentions in tidarrit.fo; Faroese Web Archive contents; exact author of any Ólavsøka 1995 page.
 - Recommended next: targeted tidarrit.fo keyword searches (heimasíða, internet, Sosialurin 1995-97); apply for Faroese Web Archive; or Uruguay Chasque ~member page directories / early captures.
+
+## 2026-12-11 09:17 UTC — CLAIM — Track A/B — URUGUAY — Search Chasque member pages and early personal web captures 1995-97 — AGENT-Grok-Automation — IN PROGRESS
