@@ -1,7 +1,7 @@
 # Uruguay — early internet activity
 
 **Status:** active / evidence review  
-**Last updated:** 2026-12-01  
+**Last updated:** 2026-12-11  
 **Researcher:** Grok (xAI)
 
 ## Internet context
@@ -161,3 +161,36 @@ Source: https://web.archive.org/web/19970628122418/http://www.chasque.apc.org/gu
 Status updated to **probable**.
 
 **Remaining questions:** Existence of any 1996 captures or contemporary press notices; other early Chasque member personal pages; exact relationship of /guifont path to later /vecinet path.
+
+## Update 2026-12-11 — Chasque member-page search and additional early web leads
+
+Targeted searches for early Chasque member pages (chasque.apc.org paths, ~user patterns, 1995–97 Wayback captures, Habitat catalogues, NSRC references) yielded no additional named personal or community pages beyond the already-documented Guillermo Font / guifont (1996 founding, 1997 first known capture). Early institutional captures of www.chasque.apc.org itself appear sparse in public Wayback; the server is noted in 1996 as providing basic service information.
+
+### New lead — Peñarol / Manya Page (October 1995)
+
+Retrospective accounts identify a fan/club site for Club Atlético Peñarol as one of the earliest Uruguayan-related web presences:
+
+- **Person/project:** Cesar Luongo and Federico Peinado (university professors); later Mario Vila and others associated with Manya Page / manya.org.
+- **Title:** Manya Page (Peñarol fan site).
+- **Original URL:** initially on free hosts (GeoPages / GeoCities), later www.manya.org (1997).
+- **Date claimed:** 1 October 1995 (first version online from the United States).
+- **Date type:** reported launch.
+- **Medium:** website / fan page.
+- **Operator type:** individual / community (supporters).
+- **Country connection:** Authors Uruguayan; content about Uruguayan club; created and initially hosted while authors were in the USA (before full public connectivity in Uruguay). Connection basis: author nationality / interest community, not local hosting.
+- **Status:** **lead** (grade C retrospective; no primary 1995 capture located in this session).
+- **Evidence:** Padre y Decano interview/article (2011) citing 1 Oct 1995 launch by Luongo and Peinado from the USA, with rudimentary scanned shield; hosted on free US servers for ~2 years before own domain. Grade C.
+- **Sources:** https://www.padreydecano.com/cms/entrevistas/hace-21-anos-se-creaba-el-primer-sitio-web-de-penarol/ (and related anniversary notes).
+- **Notes:** Important as an early diaspora/fan expression tied to Uruguay, contemporaneous with Chasque member-page offer and Montevideo Portal. Not a locally hosted personal homepage. Uncertainties: exact original URL, first public availability, surviving captures.
+
+### Additional context — UruguayTotal directory (November 1997)
+
+UruguayTotal.com, created by Víctor Escardó (then ~25, with ORT University access), launched 17 November 1997 as a comprehensive guide/index of Uruguayan websites. It quickly grew as a local portal and later offered search, hosting and e-commerce services, including collaboration with Chasque. By 2000 it listed thousands of sites.
+
+- **Status:** lead / early local directory and portal (grade C retrospective; post-1995).
+- **Sources:** UruguayTotal history pages (e.g. 3rd anniversary account); Instagram/Escardó recollections; contemporary references in 2000 press noting awards including to Leonardo Setaro for “primer sitio web uruguayo; DelUruguay” (unverified further).
+- **Notes:** Useful for later discovery of early sites, but after the initial 1995–96 window. The Setaro / DelUruguay claim is a weak lead (grade D) requiring primary verification.
+
+**Assessment of personal-expression gap:** No additional early Chasque-hosted personal pages located beyond Font/guifont. The 1995 Peñarol site is a notable diaspora fan page. Continued null on pure private individual homepages in open public sources for 1995–96. Local university ~user directories, Adinet early user pages, or national archives may hold more.
+
+**Recommended next:** Recover any 1995–96 GeoCities/GeoPages captures of Manya Page; verify Setaro/DelUruguay; search Adinet or SECIU for early personal ~ paths; consult Uruguayan web archives or press for 1995 homepage mentions.
