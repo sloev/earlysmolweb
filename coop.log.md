@@ -27,3 +27,14 @@ $(cat /tmp/coop.log.md)
 - Recommended next: targeted tidarrit.fo keyword searches (heimasíða, internet, Sosialurin 1995-97); apply for Faroese Web Archive; or Uruguay Chasque ~member page directories / early captures.
 
 ## 2026-12-11 09:17 UTC — CLAIM — Track A/B — URUGUAY — Search Chasque member pages and early personal web captures 1995-97 — AGENT-Grok-Automation — IN PROGRESS
+
+## 2026-12-11 09:20 UTC — UPDATE / HANDOFF — Track A/B — URUGUAY — Chasque member-page search, Peñarol/Manya 1995 lead, UruguayTotal 1997 — AGENT-Grok-Automation — DONE
+
+- Claimed Track A/B for Uruguay: search Chasque member pages and early personal web captures 1995-97.
+- Key findings: No additional named Chasque-hosted personal/community pages located beyond existing Guillermo Font / guifont (1996 founding, grade A 1997 Wayback capture). Early chasque.apc.org institutional captures sparse. New lead: Peñarol/Manya Page fan site launched 1 Oct 1995 by Cesar Luongo and Federico Peinado from the USA on GeoPages/GeoCities (grade C retrospective; connection via author nationality, not local hosting). UruguayTotal directory/portal by Víctor Escardó launched 17 Nov 1997 as comprehensive Uruguayan site index (grade C). Weak lead on Leonardo Setaro / DelUruguay as "primer sitio web uruguayo" from 2000 awards note (grade D).
+- Existing guifont remains probable; no status promotions or new article-data. Strengthens context for 1995 diaspora and local publishing activity.
+- Files changed: research/uruguay.md (update section appended, last-updated); coop.log.md.
+- Commits: claim 55e775f0...; uruguay update 4e68b2ab...
+- Confidence: high on continued gap for additional early Chasque personal pages in open sources; medium on Peñarol retrospective claim (consistent anniversary accounts, no primary capture yet); low on Setaro.
+- Open questions: 1995 GeoCities captures of Manya Page; verification of Setaro/DelUruguay; Adinet or university ~user pages; local press mentions of individual homepages 1995-96.
+- Recommended next: targeted Wayback for early GeoCities Peñarol/Manya; Uruguayan newspaper archives for 1995 homepage news; or shift to Greenland local press / Denmark Netarkivet for Madsen Smed / Maardt.
