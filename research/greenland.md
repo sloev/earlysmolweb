@@ -1,8 +1,8 @@
 # Greenland — early personal-web research
 
-**Status:** infrastructure and commercial web leads documented; no verified personal-site candidate yet. Atagu remains a probable 1995 institutional web-news publication. Greenland Guide is a verified early commercial tourism site from 1 November 1995. New: contemporary evidence of named individual greennet.gl email use in December 1995.
+**Status:** infrastructure and commercial web leads documented; no verified personal-site candidate yet. Atagu remains a probable 1995 institutional web-news publication. Greenland Guide is a verified early commercial tourism site from 1 November 1995. New: contemporary evidence of named individual greennet.gl email use in December 1995. 2026-12-13: contemporary AG press confirms Greennet pilot details.
 **Priority:** first wave.
-**Last updated:** 2026-12-08
+**Last updated:** 2026-12-13
 
 ## Internet and connectivity context
 
@@ -85,3 +85,19 @@ This is the earliest named individual Greenland-resident internet communication 
 - Multiple Wayback captures of later greenland-guide.gl.
 
 **Researcher note:** File restored 2026-12-04 after previous tool-limit truncation. Distinctions between infrastructure, commercial publishing, institutional newspapers, and personal expression preserved. 2026-12-08: added grade-A contemporary individual email evidence.
+
+## Update 2026-12-13 — Track A local press search (Atuagagdliutit)
+
+Targeted searches in digitized Atuagagdliutit/Grønlandsposten (AG) on timarit.is for 1995–1996 terms related to internet, greennet, homepage, www, personal pages.
+
+**Key discovery:** Contemporary July 1995 AG coverage (55. tölublað / 18 July 1995) of the emerging Greennet service. Article discusses the internet as the largest computer network, proposes naming the Greenlandic part “GREENet” (or a short Greenlandic name), invites name suggestions to AG, and states that Tele Greenland is the initial national provider. Explicitly: from 1 August 1995 to 1 January 1996, Tele will work with 10 test customers to examine different possibilities; after the test period, internet access will be opened to all who want it. Uniform connection pricing for all of Greenland. Grade B contemporary institutional/press evidence confirming the pilot timeline already noted from other sources; strengthens the public-access transition.
+
+No named individual personal homepages, ~user directories, or self-authored personal web pages located in the searched AG issues or snippets for 1995–96. Mentions of greennet.gl email appear later (e.g., AG’s own atuag@greennet.gl by 1996/97; school email in 1997 Innaarsuit article).
+
+**Additional contemporaneous access evidence:** 13 November 1997 AG article (88. tölublað) reports the opening of the world’s northernmost internet café in the village of Innaarsuit (Upernavik area) on 27 October 1997, run by Pilersuisoq with Tele Greenland and the school administration. Located in the school with two multimedia computers; first village in Greenland to get one. Mentions greennet.gl email (atuarfik.innaarsuit@greennet.gl). Grade B for expansion of individual/public access by late 1997; not a personal site.
+
+**Status impact:** Infrastructure and early individual email use further corroborated. Personal website gap remains high-confidence for open digitized press sources searched. No new candidates or status promotions. No article-data.
+
+**Uncertainties:** Full text of the July 1995 article (Cloudflare/timarit access limited in this session; relied on search-extracted text); possible Sermitsiaq issues not fully covered on timarit; private/local archives may hold more.
+
+**Next leads:** Deeper manual browse of timarit.is AG 1995–97 issues around internet/greennet keywords; check if Sermitsiaq is digitized elsewhere; university or Tele user lists; early .gl personal domains.
