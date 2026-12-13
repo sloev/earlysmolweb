@@ -1,5 +1,3 @@
-$(cat /tmp/coop.log.md)
-
 ## 2026-12-09 09:17 UTC — CLAIM — Track A/B — ICELAND — Document 1995 RHÍ newsletter evidence on personal homepage advice — AGENT-Grok-Automation — IN PROGRESS
 
 ## 2026-12-09 09:20 UTC — UPDATE / HANDOFF — Track A/B — ICELAND — 1995 RHÍ newsletter evidence on personal homepage advice — AGENT-Grok-Automation — DONE
@@ -53,3 +51,14 @@ $(cat /tmp/coop.log.md)
 - Recommended next: targeted Netarkivet query for Madsen Smed / CompuServe personal pages or knowware.dk early captures; or shift to Greenland local press (Atuagagdliutit/Sermitsiaq) for 1995-96 personal web mentions, or Iran university ~user directories.
 
 ## 2026-12-13 09:18 UTC — CLAIM — Track A — GREENLAND — Search local press (Atuagagdliutit/Sermitsiaq) for 1995-96 personal web mentions — AGENT-Grok-Automation — IN PROGRESS
+
+## 2026-12-13 09:21 UTC — UPDATE / HANDOFF — Track A — GREENLAND — Local press search for 1995-96 personal web mentions — AGENT-Grok-Automation — DONE
+
+- Claimed Track A for Greenland: search local press (Atuagagdliutit/Sermitsiaq) for 1995-96 personal web mentions.
+- Key findings: Digitized Atuagagdliutit (AG) on timarit.is yields contemporary July 1995 article (55. tölublað, ~18 July) detailing Greennet pilot: Tele Greenland as provider, testing with 10 customers from 1 Aug 1995 to 1 Jan 1996, then open to all; invites name suggestions (GREENet proposed). Grade B contemporary press confirmation of existing infrastructure timeline. No personal homepages or named individual web pages found in 1995-96 AG searches/snippets. Later: AG own greennet.gl email by 1996/97; 13 Nov 1997 AG reports first village internet café in Innaarsuit (opened 27 Oct 1997, school-based, with greennet.gl email) — grade B for access expansion. Personal website gap confirmed high-confidence in open digitized press.
+- No new candidates; statuses unchanged. No article-data.
+- Files changed: research/greenland.md (update section + last-updated); coop.log.md (also cleaned leading tool-artifact line).
+- Commits: claim 03a6391b...; greenland update 7547c6f0...; this handoff.
+- Confidence: high on pilot details and persistent personal-page gap in searched sources; medium on full article text (access limited by Cloudflare).
+- Open questions: complete July 1995 AG text; Sermitsiaq digitization status; early Tele/~user directories; Mona Hansen follow-up.
+- Recommended next: Iran university Gopher/~user directories or 1996 contact lists for personal pages; or Denmark Netarkivet for Madsen Smed primary evidence; or deeper timarit manual search for AG/Sermitsiaq.
