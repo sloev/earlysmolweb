@@ -62,3 +62,5 @@
 - Confidence: high on pilot details and persistent personal-page gap in searched sources; medium on full article text (access limited by Cloudflare).
 - Open questions: complete July 1995 AG text; Sermitsiaq digitization status; early Tele/~user directories; Mona Hansen follow-up.
 - Recommended next: Iran university Gopher/~user directories or 1996 contact lists for personal pages; or Denmark Netarkivet for Madsen Smed primary evidence; or deeper timarit manual search for AG/Sermitsiaq.
+
+## 2026-12-14 09:20 UTC — CLAIM — Track A — IRAN — Search university Gopher/~user directories and 1995-97 personal pages from 1996 contact lists — AGENT-Grok-Automation — IN PROGRESS
