@@ -75,3 +75,5 @@
 - Confidence: high on continued null for named local personal pages in open sources; high on infrastructure context (Gopher, Neda hosting capability).
 - Open questions: IA CDX for early captures on listed Gopher hosts; Persian press for "صفحه شخصی" mentions; Neda-hosted personal examples.
 - Recommended next: targeted Internet Archive CDX on cc.sharif.ac.ir / physics.ipm.ac.ir / neda.net 1996-98; or Denmark Netarkivet for Madsen Smed primary evidence; or Uruguay GeoCities Peñarol verification.
+
+## 2026-12-15 09:19 UTC — CLAIM — Track B — DENMARK — Restore corrupted research/denmark.md and search for primary evidence / Netarkivet leads on Madsen Smed and Maardt — AGENT-Grok-Automation — IN PROGRESS
