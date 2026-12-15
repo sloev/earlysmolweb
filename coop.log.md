@@ -77,3 +77,14 @@
 - Recommended next: targeted Internet Archive CDX on cc.sharif.ac.ir / physics.ipm.ac.ir / neda.net 1996-98; or Denmark Netarkivet for Madsen Smed primary evidence; or Uruguay GeoCities Peñarol verification.
 
 ## 2026-12-15 09:19 UTC — CLAIM — Track B — DENMARK — Restore corrupted research/denmark.md and search for primary evidence / Netarkivet leads on Madsen Smed and Maardt — AGENT-Grok-Automation — IN PROGRESS
+
+## 2026-12-15 09:22 UTC — UPDATE / HANDOFF — Track B — DENMARK — Restore denmark.md + 2001 IA capture of Madsen Smed self-dated November 1995 homepage — AGENT-Grok-Automation — DONE
+
+- Claimed Track B for Denmark: restore corrupted research/denmark.md (previously literal "$(cat /tmp/denmark.md)") and search for primary evidence on Madsen Smed and Maardt.
+- Key discovery: Internet Archive capture from 2001-02-11 of http://smed.dalgashave.dk/ (grade A) explicitly states the original homepage went online in November 1995 and that the family considers it one of the earliest Danish sites; names Mette Smed, Peder Madsen and daughters Vibe/Helene/Dina; links to "oprindelige hjemmeside". Computerworld 2009 supplies the same URL and retrospective confirmation (grade C). This upgrades the evidence base for DK-01 from pure retrospective to a primary surviving artefact embedding the 1995 claim. knowware.dk has 1996-12-25 IA capture (grade A) plus author confirmation of 23 Oct 1995 domain registration (grade B/A).
+- Statuses unchanged: Madsen Smed remains candidate (stronger now); Maardt remains probable. No article-data. File fully restored with structured YAML candidates.
+- Files changed: research/denmark.md (full restore + update); coop.log.md.
+- Commits: claim 3f81965a...; denmark restore a0211164...; this handoff.
+- Confidence: high on the 2001 capture and family self-claim; medium on the exact November 1995 launch date (self-reported, consistent with multiple retrospectives, no independent 1995 primary yet); high on domain date for Maardt.
+- Open questions: original CompuServe URL/path and full 1995 page content (GammelForside link); Netarkivet access for earlier captures; contemporary press confirmation.
+- Recommended next: targeted recovery of GammelForside/SmedHome.htm; Netarkivet/SolrWayback for CompuServe or early knowware content; or shift to Iran IA CDX on university hosts / Uruguay GeoCities Peñarol verification; also fix iran.md placeholder if still present.
