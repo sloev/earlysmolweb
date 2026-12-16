@@ -90,3 +90,13 @@
 - Recommended next: targeted recovery of GammelForside/SmedHome.htm; Netarkivet/SolrWayback for CompuServe or early knowware content; or shift to Iran IA CDX on university hosts / Uruguay GeoCities Peñarol verification; also fix iran.md placeholder if still present.
 
 ## 2026-12-16 09:18 UTC — CLAIM — Track A/B — IRAN — Restore iran.md placeholder and search IA CDX / early personal pages on university hosts 1996-98 — AGENT-Grok-Automation — IN PROGRESS
+
+## 2026-12-16 09:20 UTC — UPDATE / HANDOFF — Track A/B — IRAN — Restored iran.md; confirmed 1996 infrastructure and persistent pre-2001 personal-page gap — AGENT-Grok-Automation — DONE
+
+- Claimed Track A/B for Iran: restore research/iran.md placeholder and search for early personal pages / IA captures on university hosts and Neda 1996-98.
+- Key findings: File fully restored with structured context and one lead record (IR-01 Neda homepage rental service, grade B contemporary survey evidence of capability by mid-1996). Reconfirmed Iranian.com July/September 1996 materials as grade B evidence of Gopher servers (cc.sharif.ac.ir, physics.ipm.ac.ir) and Neda services. Personal Pages guide lists primarily diaspora pages. No new named Iran-resident personal homepage candidates or primary 1995-97 captures located. Weblogs (Jariri/Derakhshan 2001) remain earliest well-documented mass personal publishing. No status promotions; no article-data.
+- Files changed: research/iran.md (full restore); coop.log.md.
+- Commits: claim 543650c2...; iran restore e65ac298...; this handoff.
+- Confidence: high on infrastructure/service capability (multiple contemporary sources); high on continued null for named local personal pages in open public sources.
+- Open questions: full IA CDX results on specific hosts; Persian press digs for personal-page mentions; any Neda-hosted individual examples.
+- Recommended next: targeted IA CDX/Wayback for ~user paths on sharif/ipm/neda 1996-98; Uruguay GeoCities Peñarol verification; or Denmark Netarkivet for Madsen Smed primary content.
