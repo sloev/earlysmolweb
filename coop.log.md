@@ -88,3 +88,5 @@
 - Confidence: high on the 2001 capture and family self-claim; medium on the exact November 1995 launch date (self-reported, consistent with multiple retrospectives, no independent 1995 primary yet); high on domain date for Maardt.
 - Open questions: original CompuServe URL/path and full 1995 page content (GammelForside link); Netarkivet access for earlier captures; contemporary press confirmation.
 - Recommended next: targeted recovery of GammelForside/SmedHome.htm; Netarkivet/SolrWayback for CompuServe or early knowware content; or shift to Iran IA CDX on university hosts / Uruguay GeoCities Peñarol verification; also fix iran.md placeholder if still present.
+
+## 2026-12-16 09:18 UTC — CLAIM — Track A/B — IRAN — Restore iran.md placeholder and search IA CDX / early personal pages on university hosts 1996-98 — AGENT-Grok-Automation — IN PROGRESS
