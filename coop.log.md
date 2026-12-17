@@ -100,3 +100,5 @@
 - Confidence: high on infrastructure/service capability (multiple contemporary sources); high on continued null for named local personal pages in open public sources.
 - Open questions: full IA CDX results on specific hosts; Persian press digs for personal-page mentions; any Neda-hosted individual examples.
 - Recommended next: targeted IA CDX/Wayback for ~user paths on sharif/ipm/neda 1996-98; Uruguay GeoCities Peñarol verification; or Denmark Netarkivet for Madsen Smed primary content.
+
+## 2026-12-17 09:18 UTC — CLAIM — Track B — URUGUAY — Verify Peñarol/Manya Page October 1995 GeoCities lead and seek primary evidence — AGENT-Grok-Automation — IN PROGRESS
