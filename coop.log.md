@@ -102,3 +102,14 @@
 - Recommended next: targeted IA CDX/Wayback for ~user paths on sharif/ipm/neda 1996-98; Uruguay GeoCities Peñarol verification; or Denmark Netarkivet for Madsen Smed primary content.
 
 ## 2026-12-17 09:18 UTC — CLAIM — Track B — URUGUAY — Verify Peñarol/Manya Page October 1995 GeoCities lead and seek primary evidence — AGENT-Grok-Automation — IN PROGRESS
+
+## 2026-12-17 09:22 UTC — UPDATE / HANDOFF — Track B — URUGUAY — Manya Page upgraded to candidate with 1998 IA capture confirming October 1995 self-claim — AGENT-Grok-Automation — DONE
+
+- Claimed Track B for Uruguay: verify Peñarol/Manya Page October 1995 GeoCities lead and seek primary evidence.
+- Key discovery: Internet Archive earliest capture of www.manya.org on 7 February 1998 (https://web.archive.org/web/19980207221049/http://manya.org:80/) explicitly states visitor counter "desde octubre, 1995" and credits Federico Peinado y César Luongo (emails include luongo@ix.netcom.com). Grade A primary evidence of the site and of the 1995 self-claim. Consistent with 2011 Padre y Decano retrospective (grade C) of 1 Oct 1995 launch from the USA on GeoPages/GeoCities by the same authors. No 1995 GeoCities capture located.
+- Status upgraded from lead to candidate. No article-data (diaspora hosting). Existing guifont remains probable.
+- Files changed: research/uruguay.md (update section + status upgrade + last-updated); coop.log.md.
+- Commits: claim 77372a1c...; uruguay update/fix 2279dd16...; this handoff.
+- Confidence: high on the 1998 capture and embedded 1995 claim; medium on exact 1 Oct 1995 launch (self-reported in later artefact + retrospective, no independent 1995 primary); high on authors and diaspora connection.
+- Open questions: original GeoCities URL/path; contemporary 1995 press or directory mentions; full early page content.
+- Recommended next: targeted IA CDX on likely GeoCities paths or GeoPages for Manya/Peñarol 1995-97; Uruguayan press archives for 1995 homepage news; or Denmark Netarkivet for Madsen Smed primary content; or Iran university host CDX.
