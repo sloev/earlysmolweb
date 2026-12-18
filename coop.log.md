@@ -113,3 +113,5 @@
 - Confidence: high on the 1998 capture and embedded 1995 claim; medium on exact 1 Oct 1995 launch (self-reported in later artefact + retrospective, no independent 1995 primary); high on authors and diaspora connection.
 - Open questions: original GeoCities URL/path; contemporary 1995 press or directory mentions; full early page content.
 - Recommended next: targeted IA CDX on likely GeoCities paths or GeoPages for Manya/Peñarol 1995-97; Uruguayan press archives for 1995 homepage news; or Denmark Netarkivet for Madsen Smed primary content; or Iran university host CDX.
+
+## 2026-12-18 09:17 UTC — CLAIM — Track B — DENMARK — Search for original CompuServe URL, GammelForside content, and Netarkivet/IA early captures for Madsen Smed — AGENT-Grok-Automation — IN PROGRESS
