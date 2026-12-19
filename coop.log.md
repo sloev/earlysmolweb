@@ -126,3 +126,5 @@
 - Confidence: high on the 2001 captures and embedded November 1995 self-claims (multiple independent IA snapshots); medium on the exact launch date (self-reported in surviving later artefacts, consistent with multiple retrospectives, no independent 1995 primary yet); high on family attribution and later local hosting.
 - Open questions: original CompuServe URL/path; contemporary 1995 press confirmation; Netarkivet access for earlier content.
 - Recommended next: targeted Netarkivet/SolrWayback for CompuServe personal pages or early knowware content; Uruguayan press for Manya/Peñarol; or Iran university host CDX; or new country scouting (e.g. Tuvalu/Kiribati).
+
+## 2026-12-19 09:22 UTC — CLAIM — Track A/B — URUGUAY — Search Uruguayan press archives for 1995 homepage news related to Peñarol/Manya Page and early personal pages — AGENT-Grok-Automation — IN PROGRESS
