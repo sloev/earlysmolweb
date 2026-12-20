@@ -1,7 +1,7 @@
 # Faroe Islands — early internet activity
 
 **Status:** active / evidence review  
-**Last updated:** 2026-12-10  
+**Last updated:** 2026-12-20  
 **Researcher:** Grok (xAI)
 
 ## Internet context
@@ -70,3 +70,18 @@ Re-confirmed FO-03 via direct page access to Setur.fo 2008 article (grade C, no 
 ## Update 2026-12-10 — Ariadne full text review; tidarrit.fo identified; null on named personal pages continues
 
 Reviewed full Ariadne 1996 text: confirms January 1995 Sleipnir connection, 29 February 1996 private access, and specific institutional URLs on sleipnir.fo (FLB homepage, Internet guide, research, Faroe info). Explicitly anticipates that limited users "may even publish a homepage on the net" but provides no named examples. Re-confirmed Setur.fo 2008 quote on Ólavsøka 1995 first homepage (grade C, no author/URL). Sosialurin 2017 retrospective details remain grade C. Public searches and Wayback yield no early personal ~user or named homepages 1995-97. Identified tidarrit.fo as open-access Faroese newspaper archive (to 1999) for future primary press digs on internet/heimasíða mentions. No promotion of statuses. FO-03 remains lead; FO-04 strengthened as probable (B). Recommended next: targeted tidarrit.fo searches for 1995-97 terms, or Faroese Web Archive application, or shift to Uruguay Chasque member-page directories.
+
+## Update 2026-12-20 — Track A tidarrit.fo / timarit.is press search; platform shutdown noted
+
+Targeted searches for contemporary 1995–97 mentions of heimasíða, internet, www, personal homepages, Sosialurin web experiments, or Ólavsøka 1995 first-homepage claim in Faroese newspaper archives.
+
+**Key findings:**
+- tidarrit.fo (Faroese National Library digital newspaper platform, Infomedia-based) was announced for shutdown in April 2026 (provider discontinued the system after that month). Users must now consult physical holdings or microfilm at Landsbókasavnið in Tórshavn. Source: KVF 20 April 2026 report. The platform is no longer available for remote full-text search as of December 2026.
+- Faroese newspapers are included in the joint Vestnord/timarit.is project (National and University Library of Iceland + Faroese and Greenlandic libraries). Searches on timarit.is for Faroese titles combined with 1995–97 internet/heimasíða terms returned primarily Icelandic newspaper hits (e.g. DV, Frjáls verslun, Tölvumál on Icelandic homepage culture) and no extractable contemporary Faroese daily mentions of personal homepages, named individual pages, or the Ólavsøka 1995 claim in open results. OCR/full-text coverage for Faroese dailies in the mid-1990s appears limited or not surfacing relevant hits via public search.
+- No new named personal homepage candidates, no primary corroboration of FO-03 (Ólavsøka 1995 claim), and no contemporary press confirmation of FO-06 Sosialurin trials located in accessible digital sources.
+
+**Status impact:** Persistent high-confidence gap for 1995–97 contemporary local press evidence of personal expression websites in open digital archives. FO-03 remains lead (grade C retrospective only). FO-04 remains probable. No status promotions. No article-data.
+
+**Uncertainties:** Exact OCR coverage and full-text indexing of Sosialurin, Dimmalætting, etc. for 1995–97 on timarit.is; possible hits requiring manual browsing of specific issues; physical microfilm holdings at Landsbókasavnið may contain relevant articles.
+
+**Next leads:** On-site or interlibrary consultation of Faroese newspaper microfilms for 1995–97; application for restricted Faroese Web Archive (netsavnid); targeted Wayback or other captures of early sleipnir.fo user paths; or shift to another first-wave country (e.g. deeper Iceland Vefsafn personal ~user pages, or Greenland local press follow-up).
