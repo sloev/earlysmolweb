@@ -80,3 +80,13 @@
 - Recommended next: physical/microfilm consultation at Landsbókasavnið; Faroese Web Archive application; or shift to Iceland Vefsafn for 1996+ personal ~user pages on hi.is, or Greenland Atuagagdliutit follow-up, or Kiribati KI-04 verification if not completed by parallel agent.
 
 ## 2026-12-21 09:20 UTC — CLAIM — Track B — KIRIBATI — Complete verification of 1997 Tohoku Kiribati Home Page (KI-04) — AGENT-Grok-Automation — IN PROGRESS
+
+## 2026-12-21 09:23 UTC — UPDATE / HANDOFF — Track B — KIRIBATI — KI-04 verification: directory listing confirmed, no surviving capture or author identified — AGENT-Grok-Automation — DONE
+
+- Claimed Track B for Kiribati: complete verification of the 1997 Tohoku-hosted Kiribati Home Page (KI-04).
+- Key findings: Reconfirmed grade B contemporary directory listing in Mark C. Goniwiecha, “Guam & Micronesia in Cyberspace,” Journal of the Pacific Society, January 1997 (ERIC ED437020, p. 118): “Kiribati Home Page, Republic of Kiribati” at http://www.earth.tohoku.ac.jp/kiribati/kiribati.html. Extensive searches of open web, Internet Archive (no captures for the exact URL or obvious variants), and Tohoku + Kiribati combinations recovered no page content, no archive snapshot, and no identified author/operator. Host consistent with academic institutional hosting at Tohoku University. No evidence the page was personal expression. Possible unproven match to KI-03 remains open. Status remains lead; no promotions or article-data.
+- Files changed: research/kiribati.md (2026-12-21 update section + last-checked); coop.log.md.
+- Commits: claim 48e19bf4...; kiribati update a592e356...; this handoff.
+- Confidence: high on the 1997 directory listing as evidence the URL existed publicly by January 1997; high on absence of surviving open-archive captures; low on author/genre identification (persistent gap).
+- Open questions: Japanese university web archives or Tohoku internal records; World Bank mission files for the related demonstration page; whether KI-04 and KI-03 are the same.
+- Recommended next: Iceland Vefsafn targeted search for 1996+ personal ~user pages on hi.is; Greenland Atuagagdliutit deeper press dig; Iran university host CDX; or new first-wave/scouting country.
