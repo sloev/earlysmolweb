@@ -2,7 +2,7 @@
 
 **Status:** early infrastructure constraints documented; 1995 institutional email/ccTLD candidate; 1997 externally hosted Kiribati home-page lead; 1998 expatriate-page lead; no personal homepage verified.
 **Scope:** Republic of Kiribati, including locally resident users and i-Kiribati diaspora publishing, with attribution kept distinct.
-**Last checked:** 2026-11-22
+**Last checked:** 2026-12-21
 
 ## Internet access context
 
@@ -94,7 +94,7 @@ language: unknown (directory is English)
 notes: URL is under a Tohoku University subdomain, but the exact server/operator and physical hosting location are unverified. The 1997 directory contains both personal and institutional pages; this entry's type is unknown. Possible, unproven match to KI-03.
 uncertainties: Page contents; author/operator; personal vs institutional/reference page; whether this is Sofield's 1997/98 World Bank demonstration page; launch date; archive captures; author residence and physical hosting.
 researcher: OpenAI GPT-6
-last_checked: 2026-11-22
+last_checked: 2026-12-21
 ```
 
 ## 2000 Allinson briefing — MNRD as first Internet user and .ki sponsor (1995)
@@ -209,3 +209,13 @@ Source: https://academic.oup.com/jcmc/article/7/2/JCMC726/4584254 ; accessible c
 **Next:** search World Bank 1997/98 mission files and appendices for the web-page demonstration; query Japanese-hosted Kiribati pages and archived directories using historical terms and domain variants; seek the identity through the study's interview/methodology trail. Do not infer the author's identity from diaspora status alone.
 
 - Mark C. Goniwiecha, “Guam & Micronesia in Cyberspace,” *Journal of the Pacific Society*, January 1997, ERIC ED 437 020 (Kiribati Home Page URL listed on printed p. 118 / PDF p. 5): https://files.eric.ed.gov/fulltext/ED437020.pdf
+
+## 2026-12-21 session update (Track B) — KI-04 verification
+
+Reconfirmed the contemporary directory listing in Goniwiecha 1997 (ERIC ED437020 PDF, p. 118 / listing under Internet Resources and Home Pages) of “Kiribati Home Page, Republic of Kiribati” at http://www.earth.tohoku.ac.jp/kiribati/kiribati.html. Grade B evidence of the URL's public existence by January 1997 on a Tohoku University earth-science related host.
+
+Extensive searches (web, Wayback Machine CDX/star for the exact URL and host variants, Tohoku + Kiribati combinations, archive.org) located no surviving page content, no Internet Archive captures of the URL, and no identified author or operator. earth.tohoku.ac.jp is consistent with institutional academic hosting at Tohoku University (Graduate School of Science / Earth Science). No evidence recovered that the page was personal expression rather than institutional/reference. Possible unproven overlap with KI-03 remains open. Status remains lead; no promotion. No article-data.
+
+**Uncertainties unchanged:** page contents, author, genre, launch date, exact relation to Sofield's expatriate page.
+
+**Next leads:** Japanese university web archives or Tohoku internal records if accessible; World Bank 1997/98 mission documentation for the demonstration page; targeted CDX on related Tohoku paths.
