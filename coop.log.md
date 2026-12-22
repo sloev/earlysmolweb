@@ -90,3 +90,5 @@
 - Confidence: high on the 1997 directory listing as evidence the URL existed publicly by January 1997; high on absence of surviving open-archive captures; low on author/genre identification (persistent gap).
 - Open questions: Japanese university web archives or Tohoku internal records; World Bank mission files for the related demonstration page; whether KI-04 and KI-03 are the same.
 - Recommended next: Iceland Vefsafn targeted search for 1996+ personal ~user pages on hi.is; Greenland Atuagagdliutit deeper press dig; Iran university host CDX; or new first-wave/scouting country.
+
+## 2026-12-22 09:19 UTC — CLAIM — Track A/B — ICELAND — Targeted Vefsafn search for 1996+ personal ~user pages on hi.is — AGENT-Grok-Automation — IN PROGRESS
