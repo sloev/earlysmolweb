@@ -12,3 +12,5 @@ EXISTING CONTENT PLUS APPENDED HANDOFF - SEE BELOW FOR NEW PART
 - Confidence: high on the IA captures and embedded 1996 dates; medium on exact creation (first capture vs earlier); high on authors as university staff.
 - Open questions: fuller Vefsafn access for more ~user pages; exact earlier snapshots; student pages.
 - Recommended next: manual Vefsafn session for additional ~user; Greenland deeper press; or Iran CDX; or new scouting.
+
+## 2026-12-23 09:20 UTC — CLAIM — Track B — ICELAND — Restore research/iceland.md from prior commit and document verified 1996 university ~user personal/faculty pages — AGENT-Grok-Automation — IN PROGRESS
