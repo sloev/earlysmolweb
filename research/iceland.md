@@ -1,1 +1,114 @@
-PLACEHOLDER - WILL OVERWRITE IN NEXT IF NEEDED
+# Iceland — early personal-web research
+
+**Status:** institutional first-web milestone documented (hi.is, November 1992); one strong probable personal homepage (Björn Bjarnason, www.bjorn.is, setup 23 January 1995); two additional grade-A university-hosted personal/faculty pages from late 1996 (~peturk, ~mmh). Further candidates still to be identified.
+**Priority:** first wave.
+**Last updated:** 2026-12-23
+
+## Internet and connectivity context
+
+- 1986: UUCP connection from Hafró (Marine Research Institute) to EUnet; University of Iceland Computing Centre connected locally. Email and Usenet possible.
+- 21 July 1989: First direct IP link (SURIS to NORDUnet, IP-over-X.25 over satellite).
+- November 1992: University of Iceland website launched by Magnús Gíslason (downloaded WWW software from Usenet). Described by the university as the first website in Iceland “as far as we know.” Oldest surviving version mentioned from 1994.
+- 1995: Miðheimar / Centrum.is as early commercial ISP; Björn Bjarnason’s personal political homepage launched with their support.
+- Vefsafn (National and University Library of Iceland web archive) provides open access to Icelandic material from 1996 onward (incorporates Internet Archive captures 1996–2004).
+
+Sources: University of Iceland hi.is 30th anniversary article; ISNIC institutional histories; Skýrslutæknifélag Íslands timelines; Vefsafn description.
+
+## Personal web ecology
+
+University ~user directories on hi.is (and related hosts such as raunvis.hi.is), ISP hosting (Miðheimar), and early individual domains (.is). Faculty and staff pages appear by 1996; student pages less documented in open captures so far.
+
+## Candidates
+
+### Björn Bjarnason — www.bjorn.is (probable, 1995)
+
+- **Person / title:** Björn Bjarnason personal homepage.
+- **Date distinctions:** setup with Miðheimar 23 January 1995 (near-contemporary speech of 14 December 1995); first regular post / public notice ~19 February 1995; later recollections of 29 January as founding date.
+- **Primary evidence (grade A/B):** speech “Leið mín inn á netið” (14 December 1995) states he set up the homepage on 23 January 1995 and maintained it with weekly writing. https://www.bjorn.is/greinar/nr/585
+- **Other corroboration:** site history, 2005 Vísir anniversary, Wikipedia recognition as early political blogger.
+- **Status:** probable, strongly corroborated. Original 1995 server artefact or independent contemporary capture still needed for full verification. Not claimed as the absolute first Icelandic personal homepage without further comparative work.
+- **Connection basis:** author-residence (Icelandic politician); local support by Miðheimar in Reykjavík.
+
+### Pétur Knútsson — ~peturk on hi.is (candidate/probable, 1996)
+
+```yaml
+id: IS-02
+status: candidate
+person_or_project: Pétur Knútsson
+title: Pétur Knútsson work in progress (personal/faculty page)
+url_original: http://www.hi.is/~peturk/
+url_archived:
+  - https://web.archive.org/web/19970723003804/http://www.hi.is/~peturk/
+country_or_territory: Iceland
+connection_basis: local-hosting | author-residence
+medium: website
+activity_type: personal-expression
+operator_type: individual
+network_status: internet
+date_claimed: 4 November 1996
+date_type: last-updated
+date_precision: exact
+evidence:
+  - source_url: https://web.archive.org/web/19970723003804/http://www.hi.is/~peturk/
+    source_type: Internet Archive capture
+    observed_date: 1997-07-23
+    supports: Page footer “pk 4 Nov 1996”; identifies author as Lecturer in English Language, University of Iceland; course materials and work-in-progress content
+    grade: A
+author_attribution: Pétur Knútsson (self, footer and page content)
+language: Icelandic / English
+notes: University-hosted personal/faculty page. Strengthens 1996 ~user ecology on hi.is.
+uncertainties: Exact first creation date (footer is update-style).
+researcher: AGENT-Grok-Automation
+last_checked: 2026-12-23
+```
+
+### Magnús M. Halldórsson — ~mmh on hi.is (candidate/probable, 1996)
+
+```yaml
+id: IS-03
+status: candidate
+person_or_project: Magnús M. Halldórsson
+title: Personal/faculty page (Magnús M. Halldórsson)
+url_original: http://www.hi.is/~mmh/
+url_archived:
+  - https://web.archive.org/web/19970724124131/http://www.hi.is/~mmh/
+country_or_territory: Iceland
+connection_basis: local-hosting | author-residence
+medium: website
+activity_type: personal-expression
+operator_type: individual
+network_status: internet
+date_claimed: 18 November 1996
+date_type: last-updated
+date_precision: exact
+evidence:
+  - source_url: https://web.archive.org/web/19970724124131/http://www.hi.is/~mmh/
+    source_type: Internet Archive capture
+    observed_date: 1997-07-24
+    supports: Explicit footer “18. nóv 1996 , MMH”; hit counter “sinnum síðan 2. okt, 1996.”; identifies author and affiliation with Science Institute / University of Iceland; teaching, publications, and personal projects listed
+    grade: A
+author_attribution: Magnús M. Halldórsson (self)
+language: Icelandic / English
+notes: Strong primary artefact for late-1996 university personal expression. Author later at Reykjavík University.
+uncertainties: Exact first creation relative to October 1996 counter start.
+researcher: AGENT-Grok-Automation
+last_checked: 2026-12-23
+```
+
+## Gaps and next leads
+
+- Systematic CDX/search for additional ~user paths on hi.is, raunvis.hi.is and other early .is hosts (1996–97).
+- Manual Vefsafn browsing (Cloudflare limits automated access).
+- Contemporary 1995–96 Icelandic newspaper mentions of individual homepages.
+- Original 1995 artefacts or server logs for Björn Bjarnason / Miðheimar.
+- Student (vs faculty) pages.
+
+## Bibliography / evidence log
+
+- Internet Archive CDX and captures for www.hi.is/~peturk/ (1997-07-23) and www.hi.is/~mmh/ (1997-07-24).
+- Björn Bjarnason speech and site history (bjorn.is).
+- University of Iceland hi.is 30th-anniversary account.
+- ISNIC / Ský institutional histories.
+- Vefsafn description (Landsbókasafn).
+
+**Researcher note:** research/iceland.md restored and expanded 2026-12-23 after prior placeholder overwrite. Prior longer network chronology sections (UUCP maps, ICEUUG reports, etc.) exist in commit 2c0daa33 and earlier; they remain available in history and can be re-merged if needed. Focus of this update is the verified 1996 personal pages.
