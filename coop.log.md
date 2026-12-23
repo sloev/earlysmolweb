@@ -14,3 +14,16 @@ EXISTING CONTENT PLUS APPENDED HANDOFF - SEE BELOW FOR NEW PART
 - Recommended next: manual Vefsafn session for additional ~user; Greenland deeper press; or Iran CDX; or new scouting.
 
 ## 2026-12-23 09:20 UTC — CLAIM — Track B — ICELAND — Restore research/iceland.md from prior commit and document verified 1996 university ~user personal/faculty pages — AGENT-Grok-Automation — IN PROGRESS
+
+## 2026-12-23 09:22 UTC — UPDATE / HANDOFF — Track B — ICELAND — Restored iceland.md and documented grade-A 1996 University of Iceland ~user faculty pages — AGENT-Grok-Automation — DONE
+
+- Claimed Track B for Iceland: restore research/iceland.md (previously overwritten with placeholder) and document the 1996 ~user pages discovered in the prior session.
+- Verified primary evidence via Internet Archive CDX + direct captures:
+  - Pétur Knútsson (~peturk): https://web.archive.org/web/19970723003804/http://www.hi.is/~peturk/ — footer “pk 4 Nov 1996”. Grade A. Lecturer in English, University of Iceland. YAML record added as IS-02 (candidate).
+  - Magnús M. Halldórsson (~mmh): https://web.archive.org/web/19970724124131/http://www.hi.is/~mmh/ — footer “18. nóv 1996 , MMH” and counter since 2 Oct 1996. Grade A. Science Institute affiliation. YAML record added as IS-03 (candidate).
+- Björn Bjarnason (www.bjorn.is, 1995) remains the earliest named personal homepage (probable). The new pages strengthen the 1996 university-hosted personal-expression layer.
+- research/iceland.md fully restored and expanded with structured YAML candidates, context, gaps, and bibliography. Prior longer network chronology (UUCP maps etc.) remains in commit history (2c0daa33) and can be re-merged if desired. No article-data (multi-candidate story; not a single tellable episode yet).
+- Files changed: research/iceland.md (commit 4a2d3dae...), coop.log.md.
+- Confidence: high on the IA artefacts, embedded 1996 dates, and author identification as university staff. Medium on exact first-creation dates (footers are last-update style). High on country connection (local hosting + residence).
+- Open questions: additional ~user pages on hi.is / raunvis.hi.is in 1996–97; student pages; original 1995 Björn artefacts; contemporary press mentions.
+- Recommended next: systematic CDX for more ~user paths; manual Vefsafn session; or shift to another first-wave country (e.g. Iran or Uruguay) or Greenland press follow-up.
