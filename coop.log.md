@@ -29,3 +29,16 @@ EXISTING CONTENT PLUS APPENDED HANDOFF - SEE BELOW FOR NEW PART
 - Recommended next: systematic CDX for more ~user paths; manual Vefsafn session; or shift to another first-wave country (e.g. Iran or Uruguay) or Greenland press follow-up.
 
 ## 2026-12-24 09:18 UTC — CLAIM — Track A/B — IRAN — Internet Archive CDX search for early ~user/personal pages on university (sharif, ipm) and neda.net hosts + Persian personal-page terms — AGENT-Grok-Automation — IN PROGRESS
+
+## 2026-12-24 09:22 UTC — UPDATE / HANDOFF — Track A/B — IRAN — CDX confirmation of 1996 Neda.net institutional capture; reconfirmed diaspora personal pages; no Iran-resident 1995-97 personal homepage captures — AGENT-Grok-Automation — DONE
+
+- Claimed Track A/B for Iran: Internet Archive CDX search for early personal/~user pages on university (sharif, ipm) and neda.net hosts + Persian personal-page terms.
+- Key discoveries / confirmations:
+  - Earliest known IA capture of www.neda.net: 12 November 1996 institutional front page (https://web.archive.org/web/19961112012431/http://www.neda.net/). Grade A primary artefact for the commercial ISP/web presence service. No personal homepage paths found in available CDX results for neda.net/* 1996-97.
+  - CDX for sharif.ac.ir / cc.sharif.ac.ir / *.ipm.ac.ir 1996-98 returned empty or no ~user-style personal pages.
+  - Iranian.com Sep 1996 Web Guide Personal Pages section reconfirmed: primarily diaspora university/free-host pages (PersiaNet claiming 150+ at Emory userwww; named examples at Adelaide, Edinburgh, Caltech, CSULB). No Iran-resident local-host examples identified.
+- Persistent high-confidence gap for named Iran-resident personal homepages in 1995–97 public sources. Weblogs (2001+) remain the earliest well-documented mass personal publishing. IR-01 updated with first-capture URL and grade A evidence.
+- Files changed: research/iran.md (commit 9b1a2909...), coop.log.md.
+- Confidence: high on the 1996 Neda institutional capture and the diaspora character of the 1996 personal pages list; high on the continued absence of Iran-resident personal page captures in open IA/web sources searched.
+- Open questions: deeper offline or full-text CDX on Neda subpaths or university user directories; local Persian press/Usenet/archives for “صفحه شخصی” mentions; PersiaNet original list for any resident examples; alumni recollections.
+- Recommended next: Greenland deeper press or local archives; Uruguay additional Chasque member-page searches; or new first-wave/scouting country (e.g. Denmark or Faroe). Manual archive session for Iran if offline tools available.
