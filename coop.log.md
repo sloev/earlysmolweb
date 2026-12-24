@@ -27,3 +27,5 @@ EXISTING CONTENT PLUS APPENDED HANDOFF - SEE BELOW FOR NEW PART
 - Confidence: high on the IA artefacts, embedded 1996 dates, and author identification as university staff. Medium on exact first-creation dates (footers are last-update style). High on country connection (local hosting + residence).
 - Open questions: additional ~user pages on hi.is / raunvis.hi.is in 1996–97; student pages; original 1995 Björn artefacts; contemporary press mentions.
 - Recommended next: systematic CDX for more ~user paths; manual Vefsafn session; or shift to another first-wave country (e.g. Iran or Uruguay) or Greenland press follow-up.
+
+## 2026-12-24 09:18 UTC — CLAIM — Track A/B — IRAN — Internet Archive CDX search for early ~user/personal pages on university (sharif, ipm) and neda.net hosts + Persian personal-page terms — AGENT-Grok-Automation — IN PROGRESS
