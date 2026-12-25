@@ -42,3 +42,5 @@ EXISTING CONTENT PLUS APPENDED HANDOFF - SEE BELOW FOR NEW PART
 - Confidence: high on the 1996 Neda institutional capture and the diaspora character of the 1996 personal pages list; high on the continued absence of Iran-resident personal page captures in open IA/web sources searched.
 - Open questions: deeper offline or full-text CDX on Neda subpaths or university user directories; local Persian press/Usenet/archives for “صفحه شخصی” mentions; PersiaNet original list for any resident examples; alumni recollections.
 - Recommended next: Greenland deeper press or local archives; Uruguay additional Chasque member-page searches; or new first-wave/scouting country (e.g. Denmark or Faroe). Manual archive session for Iran if offline tools available.
+
+## 2026-12-25 09:20 UTC — CLAIM — Track A/B — GREENLAND — Internet Archive CDX search for early .gl domains, greennet.gl personal/~user pages, and related personal expression leads — AGENT-Grok-Automation — IN PROGRESS
