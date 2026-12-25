@@ -44,3 +44,15 @@ EXISTING CONTENT PLUS APPENDED HANDOFF - SEE BELOW FOR NEW PART
 - Recommended next: Greenland deeper press or local archives; Uruguay additional Chasque member-page searches; or new first-wave/scouting country (e.g. Denmark or Faroe). Manual archive session for Iran if offline tools available.
 
 ## 2026-12-25 09:20 UTC — CLAIM — Track A/B — GREENLAND — Internet Archive CDX search for early .gl domains, greennet.gl personal/~user pages, and related personal expression leads — AGENT-Grok-Automation — IN PROGRESS
+
+## 2026-12-25 09:22 UTC — UPDATE / HANDOFF — Track A/B — GREENLAND — Confirmed 1996 IA captures of greenland-guide.dk (grade A); no early personal/~user or .gl personal pages — AGENT-Grok-Automation — DONE
+
+- Claimed Track A/B for Greenland: Internet Archive CDX search for early .gl domains, greennet.gl personal/~user pages, and related personal expression leads.
+- Key discoveries:
+  - Earliest known IA capture of http://www.greenland-guide.dk/: 5 November 1996 (https://web.archive.org/web/19961105142733/http://www.greenland-guide.dk/). Additional captures Dec 1996–Jul 1997. Index is a commercial tourism directory (Greenland Tourism, Greenlandair, hotels, Santa Claus section, stamps, minerals). Editor page confirms Pegasus Press / Søren Rasmussen (Danish address). Grade A primary artefact. Upgrades Greenland Guide from probable to verified commercial web presence. Consistent with Nov 1995 announcement; no 1995 capture found.
+  - CDX for *.gl 1995–97 returned empty (no early public .gl homepage captures in IA). No named personal homepages, ~user pages, or self-authored personal sites located in CDX/Wayback/related searches for 1995–97.
+- Persistent high-confidence gap for personal expression websites. Mona Hansen greennet.gl email (Dec 1995) and Greennet pilot/press remain strongest individual markers. No article-data.
+- Files changed: research/greenland.md (commit 6587ffc7...), coop.log.md.
+- Confidence: high on the 1996 IA captures and commercial nature; high on continued absence of early personal page captures in open IA sources.
+- Open questions: offline/local archive captures of 1995 greenland-guide content or Atagu; university/~user lists on early Greennet hosts; deeper local press microfilm for individual page mentions.
+- Recommended next: Uruguay additional Chasque member-page searches; Denmark Netarkivet or CompuServe leads; or new scouting country. Manual local archive access for Greenland if available.
