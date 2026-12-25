@@ -1,8 +1,8 @@
 # Greenland — early personal-web research
 
-**Status:** infrastructure and commercial web leads documented; no verified personal-site candidate yet. Atagu remains a probable 1995 institutional web-news publication. Greenland Guide is a verified early commercial tourism site from 1 November 1995. New: contemporary evidence of named individual greennet.gl email use in December 1995. 2026-12-13: contemporary AG press confirms Greennet pilot details.
+**Status:** infrastructure and commercial web leads documented; no verified personal-site candidate yet. Atagu remains a probable 1995 institutional web-news publication. Greenland Guide is a verified early commercial tourism site from 1 November 1995 (grade A IA captures from Nov 1996). Contemporary evidence of named individual greennet.gl email use in December 1995. Personal website gap remains high-confidence.
 **Priority:** first wave.
-**Last updated:** 2026-12-13
+**Last updated:** 2026-12-25
 
 ## Internet and connectivity context
 
@@ -16,17 +16,17 @@
 - **Title:** Greenland Guide — travel and tourism information server.
 - **Original URL:** http://www.greenland-guide.dk (later also .gl variants).
 - **Date claimed:** available from 1 November 1995.
-- **Date type:** first public announcement / availability.
+- **Date type:** first public announcement / availability; first known archive capture November 1996.
 - **Medium:** commercial tourism website / directory.
-- **Operator type:** commercial (Pegasus Press, CVR 18715643, established 1 September 1995).
+- **Operator type:** commercial (Pegasus Press, CVR 18715643, established 1 September 1995; manager Søren Rasmussen, Danish address).
 - **Country connection:** content about Greenland; operator based in Denmark; partnership with Greenland Tourism a/s.
-- **Status:** **probable / verified commercial web presence** (grade B contemporary announcement).
+- **Status:** **verified commercial web presence** (grade A primary IA captures + grade B contemporary announcement).
 - **Evidence:**
   - Greenland Tourism Newsletter No. 4, November 1995: “From 1 November 1995, all those who surf the global Internet will be able to get travel information about Greenland at the Internet address below: http://www.greenland-guide.dk”. Explicitly names Greenland Tourism a/s, Greenlandair, Santa Claus Foundation, etc. Source preserved in discmaster/textfiles mirror of early CD content.
   - CVR registration for PEGASUS PRESS GREENLAND GUIDE V/SØREN RASMUSSEN dated 1995-09-01.
-  - Later captures (e.g. 2005 greenland-guide.gl) confirm continuity of the tourism guide brand.
-- **Notes:** Commercial/tourism directory, not personal expression. Strong contemporary evidence of an early public web service connected to Greenland tourism.
-- **Uncertainties:** Exact first capture date in Internet Archive not yet confirmed in this session; full 1995 page content beyond the announcement.
+  - **New 2026-12-25:** Internet Archive CDX and captures confirm the site was live by 5 November 1996: https://web.archive.org/web/19961105142733/http://www.greenland-guide.dk/ (and subsequent 1996-97 captures). The index page lists tourism info, airlines, hotels, Santa Claus section, etc. Editor page identifies Pegasus Press, manager Søren Rasmussen. Grade A primary artefact. No 1995 capture located; first surviving public archive is Nov 1996.
+- **Notes:** Commercial/tourism directory, not personal expression. Strong contemporary evidence of an early public web service connected to Greenland tourism, now with primary archive confirmation of 1996 existence.
+- **Uncertainties:** Exact first live date beyond the Nov 1995 announcement; full early content evolution.
 
 ## Early web publication — Atagu / atagu.gl (probable 1995 institutional newspaper)
 
@@ -37,16 +37,16 @@ Several retrospective and contemporary sources identify an early Atassut-associa
 - **Lex.dk (2026):** Kamikposten began as Greenland's first internet newspaper in 1995 under the name atagu.gl, operated by the Atassut party.
 - NSRC directory lists “ATAGU - The first Internet-newspaper in Greenland” linking to atagu.ki.gl.
 
-**Assessment:** Atagu is a **probable** early Greenlandic institutional/political online newspaper (not personal homepage). 1995 start is retrospective; 1996 contemporary mention exists. Earliest public archive captures known later (1999+).
+**Assessment:** Atagu is a **probable** early Greenlandic institutional/political online newspaper (not personal homepage). 1995 start is retrospective; 1996 contemporary mention exists. Earliest public archive captures known later (1999+). No early .gl captures in 1995-97 IA CDX.
 
 ## Personal homepage / individual expression search (1995–1997)
 
-Extensive public searches (English/Danish/Greenlandic terms, Wayback Machine, university directories, ISP mentions) produced **null results** for named personal homepages, ~user directories, or individual self-authored sites connected to Greenland residents in 1995–1997.
+Extensive public searches (English/Danish/Greenlandic terms, Wayback Machine, university directories, ISP mentions, IA CDX for *.gl 1995-97) produced **null results** for named personal homepages, ~user directories, or individual self-authored sites connected to Greenland residents in 1995–1997.
 
-- No confirmed personal pages on early .gl hosts, university accounts, or free hosts in open archives.
+- No confirmed personal pages on early .gl hosts, university accounts, or free hosts in open archives. CDX for *.gl 1995-97 returned empty.
 - Later personal sites (2000s) exist but fall outside the earliest window.
 
-**Status:** high-confidence gap for personal expression websites in currently accessible public sources. Local Netarkivet or private holdings may hold more.
+**Status:** high-confidence gap for personal expression websites in currently accessible public sources (including IA CDX). Local Netarkivet or private holdings may hold more.
 
 ## Contemporary individual communication — Mona Hansen / mm@greennet.gl (December 1995)
 
@@ -68,8 +68,8 @@ This is the earliest named individual Greenland-resident internet communication 
 
 ## Gaps and next leads
 
-1. Locate earliest Internet Archive or local capture of greenland-guide.dk (1995–96).
-2. Primary recovery of Atagu content or contemporary 1995 mentions.
+1. Locate any pre-Nov 1996 capture or local archive of greenland-guide.dk content (announcement is Nov 1995).
+2. Primary recovery of Atagu content or contemporary 1995 mentions; possible offline .gl archives.
 3. University or TELE Greenland ~user directories from 1996 onward; other greennet.gl email directories or early user lists.
 4. Local archives (Netarkivet equivalents, university collections) for personal pages.
 5. Contemporary press (Atuagagdliutit, Sermitsiaq) for mentions of individual web pages or early users.
@@ -82,9 +82,10 @@ This is the earliest named individual Greenland-resident internet communication 
 - NSRC Greenland reports (1995): research host connectivity.
 - CVR 18715643: Pegasus Press Greenland Guide establishment date.
 - Tusagassiuutit 2018 and Lex.dk entries on Atagu/Kamikposten.
+- Internet Archive CDX and captures: https://web.archive.org/web/19961105142733/http://www.greenland-guide.dk/ (earliest known 1996-11-05) and later 1996-97 snapshots; editor.htm confirms Pegasus Press / Søren Rasmussen.
 - Multiple Wayback captures of later greenland-guide.gl.
 
-**Researcher note:** File restored 2026-12-04 after previous tool-limit truncation. Distinctions between infrastructure, commercial publishing, institutional newspapers, and personal expression preserved. 2026-12-08: added grade-A contemporary individual email evidence.
+**Researcher note:** File restored 2026-12-04 after previous tool-limit truncation. Distinctions between infrastructure, commercial publishing, institutional newspapers, and personal expression preserved. 2026-12-08: added grade-A contemporary individual email evidence. 2026-12-25: added grade-A IA captures for Greenland Guide; confirmed null on early .gl personal pages via CDX.
 
 ## Update 2026-12-13 — Track A local press search (Atuagagdliutit)
 
@@ -101,3 +102,19 @@ No named individual personal homepages, ~user directories, or self-authored pers
 **Uncertainties:** Full text of the July 1995 article (Cloudflare/timarit access limited in this session; relied on search-extracted text); possible Sermitsiaq issues not fully covered on timarit; private/local archives may hold more.
 
 **Next leads:** Deeper manual browse of timarit.is AG 1995–97 issues around internet/greennet keywords; check if Sermitsiaq is digitized elsewhere; university or Tele user lists; early .gl personal domains.
+
+## Update 2026-12-25 — Track A/B IA CDX and capture confirmation for Greenland Guide; null on early personal pages
+
+Targeted Internet Archive CDX searches for greenland-guide.dk and *.gl domains 1995–97, plus related personal/~user and greennet terms.
+
+**Key discovery:** Earliest known IA capture of http://www.greenland-guide.dk/ is 5 November 1996 (https://web.archive.org/web/19961105142733/http://www.greenland-guide.dk/). Additional captures in Dec 1996, Jan/Apr/Jul 1997. The index page functions as a tourism directory linking to Greenland Tourism, airlines (Greenlandair), hotels, Santa Claus of Greenland, stamps, minerals office, etc. Editor page (captured ~Jan 1997) identifies publisher as Pegasus Press, manager Søren Rasmussen, Danish address in Frederiksberg, email editor@greenland-guide.dk. Grade A primary artefact confirming the commercial site was operational by late 1996, consistent with the November 1995 announcement. No earlier IA capture located. CDX for *.gl 1995–97 returned no results (no early public .gl homepage captures in IA).
+
+No named individual personal homepages, ~user pages, or self-authored personal sites located in CDX, Wayback, or related searches for 1995–97. Persistent high-confidence gap for personal expression websites. Mona Hansen email evidence and Greennet pilot/press remain the strongest individual-use markers.
+
+**Status impact:** Greenland Guide upgraded to verified commercial web presence with grade A IA evidence. Personal website gap unchanged. No new candidates. No article-data (no single tellable personal episode).
+
+**Confidence:** high on the 1996 IA captures and commercial nature; high on continued absence of early personal page captures in open IA sources.
+
+**Open questions:** Possible offline or local archive captures of 1995 greenland-guide content or Atagu; university/~user lists on early Greennet hosts; deeper local press microfilm for individual page mentions.
+
+**Recommended next:** Uruguay additional Chasque member-page searches; Denmark Netarkivet or CompuServe leads; or new scouting country. Manual local archive access for Greenland if available.
