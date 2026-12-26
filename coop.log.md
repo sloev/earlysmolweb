@@ -58,3 +58,15 @@ EXISTING CONTENT PLUS APPENDED HANDOFF - SEE BELOW FOR NEW PART
 - Recommended next: Uruguay additional Chasque member-page searches; Denmark Netarkivet or CompuServe leads; or new scouting country. Manual local archive access for Greenland if available.
 
 ## 2026-12-26 09:20 UTC — CLAIM — Track A/B — URUGUAY — Search for additional early Chasque member personal/community pages and related 1995-97 personal expression leads — AGENT-Grok-Automation — IN PROGRESS
+
+## 2026-12-26 09:25 UTC — UPDATE / HANDOFF — Track A/B — URUGUAY — Located 1997 IA capture of FUCVAM community site on chasque.apc.org (linked to Guillermo Font May 1996 claim); strengthened Chasque member-page cluster — AGENT-Grok-Automation — DONE
+
+- Claimed Track A/B for Uruguay: search for additional early Chasque member personal/community pages and related 1995-97 personal expression leads.
+- Key discoveries:
+  - New grade-A primary artefact: FUCVAM (housing cooperatives federation) site at http://www.chasque.apc.org/fucvam/ captured 28 June 1997 (https://web.archive.org/web/19970628121839/http://www.chasque.apc.org/fucvam/). Embedded last-update 30 April 1997; references May 1996 content. Guillermo Font CV claims he founded the site honorarily in May 1996 on Chasque. Strengthens individual-operated community publishing cluster with vecinet/guifont (both Font-linked).
+  - Confirmed no additional pure personal ~user-style homepages in open CDX for 1996-97 beyond known guifont. Brecha (Oct 1995) remains institutional publishing lead (C).
+- research/uruguay.md updated with structured note on UY-03 (probable community site). No article-data.
+- Files changed: research/uruguay.md, coop.log.md.
+- Confidence: high on the 1997 IA capture and Font connection; medium on exact May 1996 first-publication date (retrospective claim + timing).
+- Open questions: other undocumented Chasque member paths; 1996 primary captures; contemporary press.
+- Recommended next: Denmark Netarkivet/CompuServe for Madsen Smed primary content; or Faroe physical press; or new scouting (e.g. Tuvalu).
