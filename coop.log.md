@@ -70,3 +70,5 @@ EXISTING CONTENT PLUS APPENDED HANDOFF - SEE BELOW FOR NEW PART
 - Confidence: high on the 1997 IA capture and Font connection; medium on exact May 1996 first-publication date (retrospective claim + timing).
 - Open questions: other undocumented Chasque member paths; 1996 primary captures; contemporary press.
 - Recommended next: Denmark Netarkivet/CompuServe for Madsen Smed primary content; or Faroe physical press; or new scouting (e.g. Tuvalu).
+
+## 2026-12-27 09:20 UTC — CLAIM — Track B — DENMARK — Search for CompuServe-era primary evidence or additional 1995 Danish personal homepages for Madsen Smed / knowware.dk — AGENT-Grok-Automation — IN PROGRESS
