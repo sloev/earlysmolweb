@@ -72,3 +72,17 @@ EXISTING CONTENT PLUS APPENDED HANDOFF - SEE BELOW FOR NEW PART
 - Recommended next: Denmark Netarkivet/CompuServe for Madsen Smed primary content; or Faroe physical press; or new scouting (e.g. Tuvalu).
 
 ## 2026-12-27 09:20 UTC — CLAIM — Track B — DENMARK — Search for CompuServe-era primary evidence or additional 1995 Danish personal homepages for Madsen Smed / knowware.dk — AGENT-Grok-Automation — IN PROGRESS
+
+## 2026-12-27 09:22 UTC — UPDATE / HANDOFF — Track B — DENMARK — Recovered original CompuServe URL for Familien Madsen Smed (autumn 1995); strengthened grade-A self-evidence; no IA capture; noted Brügger/Netarkivet lead — AGENT-Grok-Automation — DONE
+
+- Claimed Track B for Denmark: search for CompuServe-era primary evidence or additional 1995 Danish personal homepages for Madsen Smed / knowware.dk.
+- Key discoveries:
+  - Recovered original URL from author-maintained page https://madsensmed.dk/familie/GammelForside/SmedHome.htm: http://ourworld.compuserve.com/homepages/PMadsen, created autumn 1995 via CompuServe work subscription. Explicit family self-statement (grade A). Internet Archive CDX for this URL is empty (no public captures).
+  - Reconfirmed multiple retrospective sources (Computerworld 2009, DR, webmuseum.dk, svift.net) identifying the family site as among the earliest private Danish homepages.
+  - knowware.dk WHOIS reconfirmed for registration 23 October 1995; Dec 1996 IA capture remains earliest content artefact (under construction).
+  - Identified Niels Brügger (Aarhus University) project on Danish web history 1992–1997 using Netarkivet material from Internet Archive (https://www.kb.dk/en/services/cultural-heritage-research-and-study/history-danish-web-1992-1997; webhistorie.dk) as high-priority lead for deeper primary evidence.
+- research/denmark.md updated with original URL in DK-01 YAML, new evidence entries, session note, and gaps. Status remains candidate (no independent 1995 contemporary confirmation or primary artefact of CompuServe page). No article-data.
+- Files changed: research/denmark.md (commit e5fef9c4...), coop.log.md.
+- Confidence: high on the family self-statements and original URL recovery; high on absence of public IA capture; medium on exact first-publication date pending contemporary corroboration; high on country connection (residence + self-description).
+- Open questions: any surviving screenshot/capture of the CompuServe page; Netarkivet access for 1995 content; contemporary press mentions; other early private pages.
+- Recommended next: application or contact for Netarkivet/Brügger project access; Faroe physical microfilm for personal heimasíða mentions; or new scouting country (e.g. Tuvalu deeper or next priority).
