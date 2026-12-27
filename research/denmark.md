@@ -1,14 +1,14 @@
 # Denmark — early personal web research
 
-Last updated: 2026-12-18
+Last updated: 2026-12-27
 
 ## Internet context (brief)
 
-Denmark had academic connectivity via DENet/DKUUG from the late 1980s, commercial ISPs (DKnet etc.) expanding in the mid-1990s, and .dk domain registrations growing rapidly after 1995–96. CompuServe was a common early commercial online service with web access for some users. National web archive (Netarkivet) exists but access is restricted; public Wayback Machine captures are the main open source for early pages.
+Denmark had academic connectivity via DENet/DKUUG from the late 1980s, commercial ISPs (DKnet etc.) expanding in the mid-1990s, and .dk domain registrations growing rapidly after 1995–96. CompuServe was a common early commercial online service with web access for some users. National web archive (Netarkivet) exists but access is restricted; public Wayback Machine captures are the main open source for early pages. Niels Brügger (Aarhus University) is researching the Danish web 1992–1997 using Netarkivet material acquired from Internet Archive (project site: webhistorie.dk).
 
 ## Personal web ecology
 
-University ~user pages, ISP hosting, free hosts, and early commercial portals. Family and individual homepages began appearing by late 1995 according to retrospective and self-reported evidence.
+University ~user pages, ISP hosting, free hosts, and early commercial portals. Family and individual homepages began appearing by late 1995 according to retrospective and self-reported evidence. CompuServe Our World homepage hosting was one early path for private users.
 
 ## Candidates
 
@@ -17,21 +17,27 @@ id: DK-01
 status: candidate
 person_or_project: Familien Madsen Smed (Mette Smed, Peder Madsen, and daughters Vibe, Helene, Dina)
 title: Familien Madsen Smeds hjemmeside
-url_original: http://smed.dalgashave.dk/ (later host; original claimed on CompuServe)
+url_original: http://ourworld.compuserve.com/homepages/PMadsen (original CompuServe, autumn 1995); later http://smed.dalgashave.dk/
 url_archived:
   - https://web.archive.org/web/20010211083649/http://smed.dalgashave.dk/
   - https://web.archive.org/web/20010405172538/http://smed.dalgashave.dk/GammelForside/SmedHome.htm
   - https://web.archive.org/web/20090922184805/http://smed.dalgashave.dk/familie/default.htm
+  - https://madsensmed.dk/familie/GammelForside/SmedHome.htm (current preserved version)
 country_or_territory: Denmark
 connection_basis: author-residence | local-hosting (later) | self-described
 medium: website
 activity_type: personal-expression
 operator_type: individual (family)
 network_status: internet
-date_claimed: November 1995
+date_claimed: November 1995 (autumn 1995)
 date_type: first-publication (self-reported)
 date_precision: month
 evidence:
+  - source_url: https://madsensmed.dk/familie/GammelForside/SmedHome.htm
+    source_type: author-maintained preserved page (current site)
+    observed_date: 2026-12-27
+    supports: Explicit statement that original website was created on CompuServe at http://ourworld.compuserve.com/homepages/PMadsen in autumn 1995 via work subscription; simple white-background page with scanned family photo; notes it is no longer available
+    grade: A
   - source_url: https://web.archive.org/web/20010211083649/http://smed.dalgashave.dk/
     source_type: Internet Archive capture of family homepage
     observed_date: 2001-02-11
@@ -54,10 +60,10 @@ evidence:
     grade: C
 author_attribution: Family self-attribution (Mette Smed / Peder Madsen)
 language: Danish
-notes: Original hosting claimed on CompuServe (via work subscription); later moved to dalgashave.dk subdomain. Multiple 2001 Internet Archive captures of both the later front page and the preserved "original" page (GammelForside/SmedHome.htm) embed the November 1995 self-claim. Generated with SpHyDir. No earlier archive capture of any CompuServe version located in open sources. Status remains candidate pending independent contemporary confirmation of the exact launch date or primary 1995 artefact.
-uncertainties: Exact original CompuServe URL/path; independent contemporary (1995) confirmation of November 1995 launch date.
+notes: Original hosting on CompuServe Our World (ourworld.compuserve.com/homepages/PMadsen), created autumn 1995 via work subscription. No Internet Archive capture of the CompuServe URL located (CDX empty). Later moved to dalgashave.dk subdomain; preserved "original" page and self-statements embed the November 1995 claim. Multiple independent retrospective sources (webmuseum.dk, Computerworld, DR, svift.net) identify it as among the earliest private Danish homepages. Generated with SpHyDir. Status remains candidate pending independent contemporary (1995) confirmation or primary artefact of the CompuServe page.
+uncertainties: Independent contemporary (1995) confirmation of exact launch date; any surviving capture or screenshot of the original CompuServe page; precise day in November.
 researcher: AGENT-Grok-Automation
-last_checked: 2026-12-18
+last_checked: 2026-12-27
 ```
 
 ```yaml
@@ -89,17 +95,17 @@ evidence:
     observed_date: 1996-12-25
     supports: Site existed and was reachable by Christmas 1996 (under-construction / web-inn message at that capture)
     grade: A
-  - source_url: multiple WHOIS / domain records (as referenced in prior research)
-    source_type: registration data
-    observed_date: n/a
-    supports: Confirms 23 October 1995 registration date
+  - source_url: https://www.woowhois.com/whois/knowware.dk
+    source_type: WHOIS / domain records
+    observed_date: 2026-12-27
+    supports: Confirms 1995-10-23 creation/registration date
     grade: A
 author_attribution: Michael Maardt (self)
 language: Danish
-notes: Strongest early dated personal/professional Danish homepage with surviving domain and early capture. February 1995 Harddisken radio mention (prior research) remains a contemporary trace of related activity. No full early content recovered beyond the 1996 placeholder capture.
+notes: Strongest early dated personal/professional Danish homepage with surviving domain and early capture. Domain registration precedes Madsen Smed claim by about one month, but no content capture before December 1996. February 1995 Harddisken radio mention (prior research) remains a contemporary trace of related activity. No full early content recovered beyond the 1996 placeholder capture.
 uncertainties: Exact date content went live vs domain registration; full early page content.
 researcher: AGENT-Grok-Automation
-last_checked: 2026-12-18
+last_checked: 2026-12-27
 ```
 
 ## 2026-12-15 session update (Track B)
@@ -110,17 +116,24 @@ Restored this file after prior tool corruption. Key advance: located 2001 Intern
 
 Recovered Internet Archive capture of the claimed original homepage at http://smed.dalgashave.dk/GammelForside/SmedHome.htm (earliest 2001-04-05). The preserved page itself states: "Denne side blev oprettet i november 1995 og har været besøgt mange gange siden." Lists family members with birth dates; generated by SpHyDir. This provides a second independent 2001 primary artefact embedding the November 1995 creation claim (grade A). No CompuServe-era capture or original URL recovered. Status remains candidate. No article-data. Strengthens the evidence base for DK-01 as an early (self-dated) private Danish family homepage.
 
+## 2026-12-27 session update (Track B)
+
+Recovered explicit original CompuServe URL from author-maintained page at https://madsensmed.dk/familie/GammelForside/SmedHome.htm: http://ourworld.compuserve.com/homepages/PMadsen, created autumn 1995 via work subscription. Internet Archive CDX for this URL returns empty (no public captures). Multiple retrospective sources reconfirm it as among the earliest private Danish homepages. knowware.dk WHOIS reconfirmed for 1995-10-23. Noted Niels Brügger / Netarkivet Danish web history project (webhistorie.dk) as high-priority lead for deeper primary evidence. No status promotion to verified (still lacks independent 1995 contemporary confirmation or primary artefact). No article-data.
+
 ## Gaps and next leads
 
-- Original CompuServe URL/path for the 1995 version.
-- Netarkivet / SolrWayback query for early CompuServe personal pages or knowware.dk pre-1996 content.
+- Any surviving capture, screenshot, or contemporaneous mention of the CompuServe PMadsen page.
+- Netarkivet / SolrWayback query (via Brügger project or application) for early CompuServe personal pages, knowware.dk pre-1996 content, or other 1995 private homepages.
 - Contemporary Danish press (1995–96) mentions of individual/family homepages.
 - Other university ~user or ISP personal pages from 1995.
+- Contact or oral history with family or Maardt for additional details.
 
 ## Bibliography / evidence log
 
 - Internet Archive CDX and captures for smed.dalgashave.dk (2001+) including GammelForside/SmedHome.htm (2001-04-05) and knowware.dk (1996+).
+- Author page: https://madsensmed.dk/familie/GammelForside/SmedHome.htm
 - Computerworld 16 Sep 2009: https://www.computerworld.dk/art/141692/her-er-danmarks-foerste-hjemmeside
 - blog.svift.net 23 Jan 2019.
-- knowware.dk author page.
-- Prior coop.log handoffs (2026-12-12, 2026-12-15).
+- knowware.dk author page and WHOIS.
+- Royal Danish Library / Niels Brügger project: https://www.kb.dk/en/services/cultural-heritage-research-and-study/history-danish-web-1992-1997 (webhistorie.dk)
+- Prior coop.log handoffs.
