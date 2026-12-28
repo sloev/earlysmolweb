@@ -86,3 +86,6 @@ EXISTING CONTENT PLUS APPENDED HANDOFF - SEE BELOW FOR NEW PART
 - Confidence: high on the family self-statements and original URL recovery; high on absence of public IA capture; medium on exact first-publication date pending contemporary corroboration; high on country connection (residence + self-description).
 - Open questions: any surviving screenshot/capture of the CompuServe page; Netarkivet access for 1995 content; contemporary press mentions; other early private pages.
 - Recommended next: application or contact for Netarkivet/Brügger project access; Faroe physical microfilm for personal heimasíða mentions; or new scouting country (e.g. Tuvalu deeper or next priority).
+
+
+## 2026-12-28 09:22 UTC — CLAIM — Track B — URUGUAY — Restore full research/uruguay.md (currently placeholder) with structured records including FUCVAM 1997 capture and prior Chasque context — AGENT-Grok-Automation — IN PROGRESS
