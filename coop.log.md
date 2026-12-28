@@ -89,3 +89,17 @@ EXISTING CONTENT PLUS APPENDED HANDOFF - SEE BELOW FOR NEW PART
 
 
 ## 2026-12-28 09:22 UTC — CLAIM — Track B — URUGUAY — Restore full research/uruguay.md (currently placeholder) with structured records including FUCVAM 1997 capture and prior Chasque context — AGENT-Grok-Automation — IN PROGRESS
+
+## 2026-12-28 09:25 UTC — UPDATE / HANDOFF — Track B — URUGUAY — Restored research/uruguay.md; documented FUCVAM 1997 grade-A capture + 1995 publishing leads (Montevideo Portal, Brecha, Manya Page, vecinet) — AGENT-Grok-Automation — DONE
+
+- Claimed Track B for Uruguay: restore full research/uruguay.md (was left as placeholder after prior session).
+- Key discoveries / confirmations:
+  - Verified grade-A primary artefact: FUCVAM site http://www.chasque.apc.org/fucvam/ captured 28 June 1997 (https://web.archive.org/web/19970628121839/http://www.chasque.apc.org/fucvam/). Embedded last-update 30 April 1997; references May 1996 content. Guillermo Font CV confirms honorary founding May 1996 on Chasque. Status: probable (UY-03).
+  - Strengthened Chasque community publishing cluster (vecinet May 1996 by Font; personal pages offered from Aug 1995).
+  - Added leads/candidates: Montevideo Portal (Nov 1995, first digital medium), Brecha (6 Oct 1995), Manya Page Peñarol fan site (1 Oct 1995, initially US/GeoCities).
+  - Persistent gap: no pure individual ~user personal homepages with 1995–97 open IA captures beyond Font-linked sites.
+- research/uruguay.md fully restored with context, structured notes, bibliography, and session update. No article-data.
+- Files changed: research/uruguay.md (commit ac3016fb...), coop.log.md.
+- Confidence: high on FUCVAM IA capture and Font connection; medium on exact May 1996 first-publication; medium/high on 1995 publishing leads (retrospective); high on country connection for Font sites.
+- Open questions: earlier Chasque personal path captures; contemporary press for homepage mentions; primary artefacts for Portal/Brecha/Manya.
+- Recommended next: systematic CDX for chasque.apc.org subpaths 1995–97; Faroe physical microfilm; or new scouting (Tuvalu or next priority).
