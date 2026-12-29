@@ -1,6 +1,6 @@
 # Denmark — early personal web research
 
-Last updated: 2026-12-27
+Last updated: 2026-12-29
 
 ## Internet context (brief)
 
@@ -108,6 +108,72 @@ researcher: AGENT-Grok-Automation
 last_checked: 2026-12-27
 ```
 
+```yaml
+id: DK-03
+status: lead
+person_or_project: Helle Degn
+title: Personal web page (first Danish MP with personal page)
+url_original: unknown
+url_archived:
+country_or_territory: Denmark
+connection_basis: author-residence | self-described (hypothesis)
+medium: website
+activity_type: personal-expression | political-publishing
+operator_type: individual
+network_status: internet
+date_claimed: June 1995
+date_type: first-publication (retrospective claim)
+date_precision: month
+evidence:
+  - source_url: http://webhistorie.dk/timeline-2/
+    source_type: research project timeline (Niels Brügger)
+    observed_date: 2026-12-29
+    supports: "Social democrat Helle Degn first Danish member of Parliament with a personal web page." (June 1995 entry)
+    grade: C
+author_attribution: Helle Degn (claimed)
+language: Danish (presumed)
+notes: Listed in Brügger's webhistorie.dk timeline as the first Danish MP with a personal web page in June 1995. No original URL, archive capture, or contemporary corroboration located in this session. Later site helledegn.dk exists (CV capture 2015) but not confirmed as continuation. Status: lead only.
+uncertainties: Original URL; whether page was personal or party-related; any surviving artefact or contemporary mention.
+researcher: AGENT-Grok-Automation
+last_checked: 2026-12-29
+```
+
+```yaml
+id: DK-04
+status: lead
+person_or_project: Stensgård Skole (Gladsaxe)
+title: School web page (first Danish primary school)
+url_original: http://www.dkweb.com/stengard
+url_archived:
+  - https://web.archive.org/web/19971108140737/http://www.dkweb.com/stengard
+country_or_territory: Denmark
+connection_basis: local-hosting | institutional
+medium: website
+activity_type: publishing | institutional
+operator_type: institutional (school)
+network_status: internet
+date_claimed: October 1995
+date_type: first-publication (retrospective claim)
+date_precision: month
+evidence:
+  - source_url: http://webhistorie.dk/timeline-2/
+    source_type: research project timeline (Niels Brügger)
+    observed_date: 2026-12-29
+    supports: "Stensgård Skole in Gladsaxe is the first Danish primary school to establish their own web page." Links to 1997 IA capture.
+    grade: C
+  - source_url: https://web.archive.org/web/19971108140737/http://www.dkweb.com/stengard
+    source_type: Internet Archive capture (first available)
+    observed_date: 1997-11-08
+    supports: Page existed by November 1997; timeline claims October 1995 establishment.
+    grade: B (for existence by 1997)
+author_attribution: School staff (unknown individuals)
+language: Danish
+notes: Institutional school site, not pure personal expression, but early local educational web presence. Timeline provides the 1995 date; open IA has 1997 capture. No earlier capture located.
+uncertainties: Exact creation/publication date before 1997 capture; content of early version; individual creators.
+researcher: AGENT-Grok-Automation
+last_checked: 2026-12-29
+```
+
 ## 2026-12-15 session update (Track B)
 
 Restored this file after prior tool corruption. Key advance: located 2001 Internet Archive capture of smed.dalgashave.dk containing explicit family self-statement that the original homepage went online in November 1995 and that they regard it as one of the earliest Danish sites. This upgrades the surviving evidence base for DK-01 from pure retrospective (grade C) to a primary artefact (grade A) that embeds the 1995 claim. Original CompuServe URL still unrecovered. knowware.dk confirmed with 1996 capture and author domain-date statement. No status promotion to verified; no article-data block (evidence remains incomplete for a full public narrative). Persistent gap on primary 1995 page content and Netarkivet access.
@@ -120,6 +186,14 @@ Recovered Internet Archive capture of the claimed original homepage at http://sm
 
 Recovered explicit original CompuServe URL from author-maintained page at https://madsensmed.dk/familie/GammelForside/SmedHome.htm: http://ourworld.compuserve.com/homepages/PMadsen, created autumn 1995 via work subscription. Internet Archive CDX for this URL returns empty (no public captures). Multiple retrospective sources reconfirm it as among the earliest private Danish homepages. knowware.dk WHOIS reconfirmed for 1995-10-23. Noted Niels Brügger / Netarkivet Danish web history project (webhistorie.dk) as high-priority lead for deeper primary evidence. No status promotion to verified (still lacks independent 1995 contemporary confirmation or primary artefact). No article-data.
 
+## 2026-12-29 session update (Track A/B)
+
+Reviewed Niels Brügger's webhistorie.dk timeline for additional 1995 Danish web activity. New leads:
+- DK-03: Helle Degn (Social Democrat MP) listed as first Danish member of Parliament with a personal web page (June 1995). Grade C retrospective; no URL or artefact recovered. Status: lead.
+- DK-04: Stensgård Skole (Gladsaxe) listed as first Danish primary school to establish its own web page (October 1995), with linked 1997 IA capture of http://www.dkweb.com/stengard. Grade C for 1995 date; B for 1997 existence. Institutional, not personal. Status: lead.
+
+These strengthen the mid-1995 institutional and political personal-page context around the Madsen Smed / knowware.dk candidates. No new primary artefacts for pure personal homepages. No status promotions. No article-data. Persistent gaps remain on Netarkivet access and contemporary 1995 corroboration.
+
 ## Gaps and next leads
 
 - Any surviving capture, screenshot, or contemporaneous mention of the CompuServe PMadsen page.
@@ -127,6 +201,8 @@ Recovered explicit original CompuServe URL from author-maintained page at https:
 - Contemporary Danish press (1995–96) mentions of individual/family homepages.
 - Other university ~user or ISP personal pages from 1995.
 - Contact or oral history with family or Maardt for additional details.
+- Recover original Helle Degn 1995 page URL or any contemporary reference.
+- Earlier captures or content of Stensgård Skole page; confirm creators.
 
 ## Bibliography / evidence log
 
@@ -136,4 +212,6 @@ Recovered explicit original CompuServe URL from author-maintained page at https:
 - blog.svift.net 23 Jan 2019.
 - knowware.dk author page and WHOIS.
 - Royal Danish Library / Niels Brügger project: https://www.kb.dk/en/services/cultural-heritage-research-and-study/history-danish-web-1992-1997 (webhistorie.dk)
+- Timeline: http://webhistorie.dk/timeline-2/
+- Stensgård IA: https://web.archive.org/web/19971108140737/http://www.dkweb.com/stengard
 - Prior coop.log handoffs.
