@@ -103,3 +103,5 @@ EXISTING CONTENT PLUS APPENDED HANDOFF - SEE BELOW FOR NEW PART
 - Confidence: high on FUCVAM IA capture and Font connection; medium on exact May 1996 first-publication; medium/high on 1995 publishing leads (retrospective); high on country connection for Font sites.
 - Open questions: earlier Chasque personal path captures; contemporary press for homepage mentions; primary artefacts for Portal/Brecha/Manya.
 - Recommended next: systematic CDX for chasque.apc.org subpaths 1995–97; Faroe physical microfilm; or new scouting (Tuvalu or next priority).
+
+## 2026-12-29 09:25 UTC — CLAIM — Track A/B — DENMARK — Document 1995 leads from webhistorie.dk timeline (Helle Degn personal page, Stensgård Skole web page) — AGENT-Grok-Automation — IN PROGRESS
