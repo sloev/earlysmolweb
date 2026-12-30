@@ -1,7 +1,7 @@
 # Faroe Islands — early internet activity
 
 **Status:** active / evidence review  
-**Last updated:** 2026-12-20  
+**Last updated:** 2026-12-30  
 **Researcher:** Grok (xAI)
 
 ## Internet context
@@ -16,6 +16,8 @@ Key contemporary sources:
 - Føroya Tele history: private Internet from 1996 (dial-up); university had exclusive access previously. https://www.ft.fo/en/faroese-telecom/our-story/
 
 Institutional pages documented on sleipnir.fo in 1996: FLB homepage http://www.sleipnir.fo/flb/flbheim.htm, Internet guide http://www.sleipnir.fo/flb/flbint.htm, university research http://www.sleipnir.fo/research.htm, Faroe information http://www.sleipnir.fo/faroe/faroe.htm.
+
+Olivant.fo / heima.olivant.fo appears to have been the early personal homepage hosting service associated with Føroya Tele / Telefonverkid (AS15389), providing ~user style personal pages.
 
 ## Earliest known examples by category
 
@@ -37,14 +39,17 @@ Institutional pages documented on sleipnir.fo in 1996: FLB homepage http://www.s
 
 - **FO-05** (candidate): Anfinn Frederiksen personal page (earliest surviving personal candidate previously noted with ~2000 capture). No new primary evidence located in this session; retain as candidate pending archive verification. Connection basis: local-hosting / author-residence (hypothesis).
 
-**Null results (2026-11-24/25, 2026-12-02, and 2026-12-10 searches):** No named individual personal homepages, ~user directories, or private user pages located for 1995–1997 on sleipnir.fo / Olivant / TFL in public web searches, Wayback, or contemporary references. Private homepage capability existed from February 1996; no specific authors identified. Searches in English and Faroese for personal heimasíða, user pages, and named individuals returned no primary evidence of early personal expression sites. Ariadne (1996) anticipates limited homepage publishing but names none.
+- **FO-07** (candidate): Roy Philbrow / Lunda Net / Teknirøðir um lundar — personal hobby site about puffins and Faroese life. Original URL: http://heima.olivant.fo/~framtak/index.html . Archived: https://web.archive.org/web/20070621002555/http://heima.olivant.fo/~framtak/index.html (2007-06-21 capture). Self-copyright © 1997-2007 Roy Philbrow, Framtak, Toftir, Faroe Islands. Medium: website. Activity type: personal-expression (hobby cartoons, local info). Operator type: individual. Connection basis: author-residence + local-hosting (Olivant/Føroya Tele). Date claimed: 1997 (inferred from copyright statement). Date type: inferred. Date precision: year. Evidence: IA capture with embedded copyright (grade A for existence by 2007; grade C for 1997 start). Status: candidate. Uncertainties: exact first publication date; earlier captures not located due to IA rate limits. Other ~user pages on same host (e.g. ~mykines, ~gni) indicate broader personal hosting on Olivant.
+
+**Null results (prior sessions):** No named individual personal homepages for 1995–1996 located in open sources. FO-07 is the earliest named personal/hobby site on local ISP hosting with a surviving artefact and self-dated start in the 1997 window.
 
 ## Gaps and next leads
 
 - Access Faroese Web Archive (landsbokasavnid.fo/netsavnid) for early .fo captures (not open access; requires application). Priority for personal and institutional pages.
-- Full 1995 Sosialurin or other local press for Ólavsøka 1995 homepage claim or named pages; contemporary 1995-97 press for Sosialurin experiments. **tidarrit.fo** (Faroese National Library digital newspaper archive, open access to ~1999) is a high-priority primary source for contemporary mentions.
-- University staff or early Sleipnir/TFL user directories.
+- Full 1995 Sosialurin or other local press for Ólavsøka 1995 homepage claim or named pages; contemporary 1995-97 press for Sosialurin experiments. **tidarrit.fo** platform shut down 2026; physical microfilm at Landsbókasavnið.
+- University staff or early Sleipnir/TFL/Olivant user directories.
 - Verify FO-05 Anfinn Frederiksen via archives.
+- Earlier IA captures of heima.olivant.fo/~framtak or other ~user paths; systematic CDX when rate limits allow.
 - Pre-Web email/UUCP/BITNET activity if any.
 
 ## Bibliography / evidence log
@@ -56,6 +61,7 @@ Institutional pages documented on sleipnir.fo in 1996: FLB homepage http://www.s
 - ICANNWiki summary: https://icannwiki.org/History_of_the_Internet_in_the_Faroe_Islands
 - Sosialurin 20 years online (2017): https://www.in.fo/news-detail/sosialurin-hevur-verid-toekur-a-netinum-i-20-ar
 - tidarrit.fo: https://www.tidarrit.fo/ (Faroese newspapers to 1999)
+- Roy Philbrow Lunda Net: https://web.archive.org/web/20070621002555/http://heima.olivant.fo/~framtak/index.html
 
 No article-data block: no specific named personal episode with primary evidence sufficient for a tellable story.
 
@@ -85,3 +91,20 @@ Targeted searches for contemporary 1995–97 mentions of heimasíða, internet, 
 **Uncertainties:** Exact OCR coverage and full-text indexing of Sosialurin, Dimmalætting, etc. for 1995–97 on timarit.is; possible hits requiring manual browsing of specific issues; physical microfilm holdings at Landsbókasavnið may contain relevant articles.
 
 **Next leads:** On-site or interlibrary consultation of Faroese newspaper microfilms for 1995–97; application for restricted Faroese Web Archive (netsavnid); targeted Wayback or other captures of early sleipnir.fo user paths; or shift to another first-wave country (e.g. deeper Iceland Vefsafn personal ~user pages, or Greenland local press follow-up).
+
+## Update 2026-12-30 — Track A/B olivant.fo / heima.olivant.fo personal hosting search
+
+Targeted searches for early personal/~user pages on Olivant (Føroya Tele) hosting.
+
+**Key discovery:**
+- Located 2007-06-21 IA capture of http://heima.olivant.fo/~framtak/index.html : Roy Philbrow's "Lunda Net" / "Teknirøðir um lundar" (puffin cartoons and Faroese local content). Footer: © 1997-2007 Roy Philbrow, Framtak, Toftir, Faroe Islands. Grade A primary artefact for the page's existence and content by 2007; grade C self-statement for 1997 start. First named individual personal/hobby site on local ISP ~user hosting identified for the Faroes in the late-1990s window.
+- Olivant.fo is associated with Føroya Tele / Telefonverkid; heima.olivant.fo served as personal homepage host (additional ~user examples like ~mykines and ~gni exist in later captures).
+- No earlier (1996-97) captures located in this session (IA CDX rate-limited). FO-05 Anfinn Frederiksen still unverified in open sources.
+
+**Status impact:** FO-07 added as candidate. Strengthens evidence of local personal homepage hosting on Olivant by at least 1997 (self-dated). Gap for 1995-96 named personal pages remains. No article-data.
+
+**Confidence:** high on the 2007 capture and local hosting/residence connection; medium on exact 1997 creation date (copyright statement only).
+
+**Open questions:** Earlier Wayback captures of the ~framtak path or other early ~user pages; contemporary press mentions of personal heimasíður on Olivant; Faroese Web Archive access for pre-2000 .fo content.
+
+**Recommended next:** Systematic IA CDX for heima.olivant.fo/* 1997-2000 when possible; Faroese Web Archive application; or shift to next priority country (e.g. Tuvalu or Kiribati scouting).
