@@ -1,7 +1,7 @@
 # Uruguay — early internet activity
 
 **Status:** active / evidence review  
-**Last updated:** 2026-12-28  
+**Last updated:** 2026-12-31  
 **Researcher:** Grok (xAI)
 
 ## Internet context
@@ -30,7 +30,7 @@ Key contemporary/retrospective sources:
 
 - **UY-06** (lead): Manya Page (Peñarol fan site). First version October 1995 by César Luongo and Federico Peinado (university professors), initially hosted from USA then GeoCities, own domain 1997 (www.manya.org). Claimed among earliest club/fan sites in Uruguay. Medium: website. Operator: individual/community. Date claimed: 1995-10-01. Evidence: 2011 interview retrospective (grade C). No primary 1995 capture located.
 
-**Personal expression notes:** Chasque explicitly offered personal WWW pages from August 1995. No pure individual ~user-style personal homepages with 1995–97 primary captures identified in open IA/CDX beyond the Font-linked community sites. Diaspora or university-hosted examples may exist but not yet located.
+**Personal expression notes:** Chasque explicitly offered personal WWW pages from August 1995 (Roberto Bissio history: “Los socios pueden comenzar a navegar por la World Wide Web y a tener sus propias páginas de WWW.”). No pure individual ~user-style personal homepages with 1995–97 primary captures identified in open IA/CDX or public searches beyond the Font-linked community sites. Diaspora or university-hosted examples may exist but not yet located.
 
 ## Gaps and next leads
 - Full IA/CDX sweep for chasque.apc.org/* 1995–97 personal paths, guifont, vecinet early captures.
@@ -51,3 +51,12 @@ No article-data: cluster of community/commercial sites rather than a single name
 
 ## Update 2026-12-28 — Track B restore and FUCVAM documentation
 Restored full research file (previously left as placeholder). Confirmed grade-A 28 June 1997 IA capture of FUCVAM on chasque.apc.org with embedded April 1997 update and May 1996 references. Added structured notes on Font/vecinet (May 1996), Montevideo Portal (Nov 1995), Brecha (Oct 1995), and Manya Page (Oct 1995) as leads/candidates. Persistent gap for pure personal ~user homepages in open sources. Statuses not over-promoted. Recommended next: deeper CDX on Chasque subpaths or local press.
+
+## Update 2026-12-31 — Track A/B deeper search for Chasque personal pages
+Reconfirmed Roberto Bissio’s history (grade C retrospective but detailed operator account) that from August 1995 Chasque offered SLIP/PPP graphical access and that members could publish their own WWW pages; explosive user growth in 1996. Extensive public searches (English/Spanish terms for personal pages, ~user paths, homepage, “página personal”, Chasque + 1995-97) and related IA/CDX probes produced no new named pure individual personal homepages or ~user-style captures in the 1995–97 window. Font’s community/organizational sites (FUCVAM May 1996, vecinet May 1996) remain the strongest early Chasque-hosted examples. Manya Page (Oct 1995, initially external) stays a lead. Persistent high-confidence gap for pure personal expression sites in open sources. No new candidates or status promotions. No article-data.
+
+**Confidence:** high on the August 1995 capability statement and on the continued absence of pure personal page artefacts in open web/IA sources; medium on whether such pages existed but were not captured or indexed.
+
+**Open questions:** Early member directories or ~user listings on chasque.apc.org; contemporary Uruguayan press mentions of individual personal pages in 1995-96; possible Adinet personal hosting; offline archives of early Chasque user content.
+
+**Recommended next:** Local press digs (El País, El Observador 1995-96 internet/homepage terms) or systematic CDX when rate limits allow; or shift to next priority country (e.g. Tuvalu/Kiribati follow-ups or new scouting).
