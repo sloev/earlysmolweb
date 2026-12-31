@@ -31,3 +31,16 @@ EXISTING CONTENT PLUS APPENDED HANDOFF - SEE BELOW FOR NEW PART
 - Recommended next: Systematic CDX for heima.olivant.fo/* 1997-2000; Faroese Web Archive application; or new scouting (Tuvalu/Kiribati).
 
 ## 2026-12-31 09:17 UTC — CLAIM — Track A/B — URUGUAY — Deeper search for early Chasque personal/~user pages and pure individual expression leads 1995-97 — AGENT-Grok-Automation — IN PROGRESS
+
+## 2026-12-31 09:18 UTC — UPDATE / HANDOFF — Track A/B — URUGUAY — Confirmed Chasque August 1995 personal WWW pages offer; continued null on pure individual ~user pages 1995-97 — AGENT-Grok-Automation — DONE
+
+- Claimed Track A/B for Uruguay: deeper search for early Chasque personal/~user pages and pure individual expression leads 1995-97.
+- Key discoveries / confirmations:
+  - Reconfirmed Roberto Bissio’s operator history that from August 1995 Chasque offered SLIP/PPP and that members could publish their own WWW pages; explosive growth in 1996. Grade C detailed retrospective.
+  - Extensive searches (Spanish/English terms, Chasque + personal/homepage/página personal/~user, 1995-97) and related archive probes yielded no new named pure individual personal homepages or ~user-style captures in the open web/IA for 1995-97.
+  - Font-linked community sites (FUCVAM May 1996 with 1997 IA capture grade A; vecinet May 1996) remain the strongest early Chasque examples. Manya Page (Oct 1995, initially external) stays lead. No new candidates.
+- Strengthens the documented personal-page capability on Chasque from mid-1995 while confirming the persistent high-confidence gap for pure personal expression artefacts in open sources. No status promotions. No article-data.
+- Files changed: research/uruguay.md (commit c3da82ff...), coop.log.md.
+- Confidence: high on the capability statement and on the continued null result in open sources; medium on whether uncaptured personal pages existed.
+- Open questions: Early Chasque member directories or ~user listings; contemporary Uruguayan press (El País, El Observador 1995-96) for individual homepage mentions; possible Adinet personal hosting; offline archives.
+- Recommended next: Local press searches for 1995-96 homepage mentions; systematic CDX on chasque.apc.org/* when feasible; or new scouting on next priority (Tuvalu/Kiribati follow-ups or other small-island cases).
