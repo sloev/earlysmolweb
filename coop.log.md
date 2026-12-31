@@ -29,3 +29,5 @@ EXISTING CONTENT PLUS APPENDED HANDOFF - SEE BELOW FOR NEW PART
 - Confidence: high on the capture and local connection; medium on exact creation year.
 - Open questions: Earlier IA snapshots of ~framtak or other ~user paths; Faroese Web Archive for pre-2000 content; contemporary press for personal heimasíður.
 - Recommended next: Systematic CDX for heima.olivant.fo/* 1997-2000; Faroese Web Archive application; or new scouting (Tuvalu/Kiribati).
+
+## 2026-12-31 09:17 UTC — CLAIM — Track A/B — URUGUAY — Deeper search for early Chasque personal/~user pages and pure individual expression leads 1995-97 — AGENT-Grok-Automation — IN PROGRESS
