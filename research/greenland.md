@@ -2,7 +2,7 @@
 
 **Status:** infrastructure and commercial web leads documented; no verified personal-site candidate yet. Atagu remains a probable 1995 institutional web-news publication. Greenland Guide is a verified early commercial tourism site from 1 November 1995 (grade A IA captures from Nov 1996). Contemporary evidence of named individual greennet.gl email use in December 1995. Personal website gap remains high-confidence.
 **Priority:** first wave.
-**Last updated:** 2026-12-25
+**Last updated:** 2027-01-01
 
 ## Internet and connectivity context
 
@@ -118,3 +118,21 @@ No named individual personal homepages, ~user pages, or self-authored personal s
 **Open questions:** Possible offline or local archive captures of 1995 greenland-guide content or Atagu; university/~user lists on early Greennet hosts; deeper local press microfilm for individual page mentions.
 
 **Recommended next:** Uruguay additional Chasque member-page searches; Denmark Netarkivet or CompuServe leads; or new scouting country. Manual local archive access for Greenland if available.
+
+## Update 2027-01-01 — Track A further search for personal/~user pages and greennet.gl individual expression 1995-97
+
+Targeted web searches (English/Danish terms for personal homepage, hjemmeside, ~user, greennet.gl personal, press mentions, archive.org probes) and review of later academic sources (e.g. Lona Lynge thesis on Greenlandic web identity practices, ca. 2000s sites such as Inequnaq.com, dating.gl, Arto.dk Greenlandic users).
+
+**Key findings / confirmations:**
+- No new named individual personal homepages, ~user-style pages, or self-authored personal websites connected to Greenland residents located in open web, IA references, or press snippets for 1995–97.
+- greennet.gl domain registration date is 2000-03-25 (WHOIS); early activity was email service under Tele Greenland. 2017 Telecompaper report notes shutdown of Greennet.gl e-mail system as part of rationalisation.
+- Later community/entertainment sites (Inequnaq.com as early entertainment/meeting place, dating.gl) appear in retrospective student work as post-pilot mass phenomena, outside the 1995–97 window. No primary early captures identified here.
+- Mona Hansen (mm@greennet.gl, Dec 1995) remains the earliest named individual Greenland-resident internet communication. Atagu and Greenland Guide remain the strongest early web publications (institutional/commercial).
+
+**Status impact:** High-confidence gap for personal expression websites in open public sources reconfirmed. No new candidates or status promotions. No article-data (no specific tellable personal homepage episode).
+
+**Confidence:** high on the continued null result in accessible open sources; medium on whether uncaptured personal pages existed in local/offline holdings.
+
+**Open questions:** Local university or Tele user directories from 1996; Sermitsiaq or other microfilm for homepage mentions; possible early .gl personal domains not in IA CDX; contact with early greennet users or Anders Nilsson for Atagu details.
+
+**Recommended next:** Manual local archive access (Netarkivet/Greenland equivalents) if feasible; or shift scouting to next priority country (e.g. Tuvalu/Kiribati follow-ups) or deeper Iceland ~user systematic search.
