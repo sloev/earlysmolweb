@@ -58,3 +58,15 @@ EXISTING CONTENT PLUS APPENDED HANDOFF - SEE BELOW FOR NEW PART
 - Confidence: high on the continued null result in open public sources; medium on possible uncaptured pages in local/offline archives.
 - Open questions: Local university/Tele ~user directories 1996+; Sermitsiaq or microfilm for homepage mentions; early .gl personal domains outside IA CDX; contact early users or Anders Nilsson.
 - Recommended next: Manual local archive access if available; or new scouting on next priority (Tuvalu/Kiribati follow-ups, systematic Iceland ~user CDX, or other first-wave gaps).
+
+## 2027-01-02 09:18 UTC — CLAIM — Track A — ICELAND — Search for additional early personal/~user pages and contemporary press mentions of individual homepages 1995-97 — AGENT-Grok-Automation — IN PROGRESS
+
+## 2027-01-02 09:19 UTC — UPDATE / HANDOFF — Track A — ICELAND — Documented IS-04 Konráð Jónsson (age 12) personal homepage lead from 17 Aug 1996 DV article (http://www.treknet.is/konni) — AGENT-Grok-Automation — DONE
+
+- Claimed Track A for Iceland: search for additional early personal/~user pages and contemporary press mentions of individual homepages 1995-97.
+- Key discovery: New lead IS-04 — Konráð Jónsson (12 years old) personal homepage at http://www.treknet.is/konni, named and described in contemporary Dagblaðið Vísir (DV) article of 17 August 1996. Article details his advanced Internet skills, existing homepage, and plans for an Icelandic Simpsons fan page in September. Grade B contemporaneous newspaper evidence of ordinary individual personal expression on local ISP Treknet.is. No IA capture of the URL located. Confirms Treknet as 1996 ISP with personal hosting (e.g. /saemund forum captured 1997).
+- Strengthens evidence of mid-1996 personal homepage publishing outside university ~user ecology. No new primary artefacts or status promotions for existing candidates. No article-data.
+- Files changed: research/iceland.md (commit d6914335...), coop.log.md.
+- Confidence: high on the press mention and local connection; medium on whether the page content survives or was purely personal.
+- Open questions: Archive captures of treknet.is/konni or other early personal paths; further 1995-96 press mentions of named individual heimasíður; Vefsafn full-text search for personal pages.
+- Recommended next: Systematic IA/Vefsafn CDX on treknet.is/* and other early ISPs; or new scouting on next priority (e.g. Kiribati follow-ups or Iran deeper search).
