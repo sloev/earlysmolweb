@@ -2,7 +2,7 @@
 
 **Status:** institutional first-web milestone documented (hi.is, November 1992); one strong probable personal homepage (Björn Bjarnason, www.bjorn.is, setup 23 January 1995); two additional grade-A university-hosted personal/faculty pages from late 1996 (~peturk, ~mmh). Further candidates still to be identified.
 **Priority:** first wave.
-**Last updated:** 2026-12-23
+**Last updated:** 2027-01-02
 
 ## Internet and connectivity context
 
@@ -16,7 +16,7 @@ Sources: University of Iceland hi.is 30th anniversary article; ISNIC institution
 
 ## Personal web ecology
 
-University ~user directories on hi.is (and related hosts such as raunvis.hi.is), ISP hosting (Miðheimar), and early individual domains (.is). Faculty and staff pages appear by 1996; student pages less documented in open captures so far.
+University ~user directories on hi.is (and related hosts such as raunvis.hi.is), ISP hosting (Miðheimar), and early individual domains (.is). Faculty and staff pages appear by 1996; student pages less documented in open captures so far. Local ISPs such as Treknet.is offered personal account hosting (e.g. /username paths) by 1996.
 
 ## Candidates
 
@@ -95,6 +95,42 @@ researcher: AGENT-Grok-Automation
 last_checked: 2026-12-23
 ```
 
+### Konráð Jónsson — personal homepage on treknet.is (lead, 1996)
+
+```yaml
+id: IS-04
+status: lead
+person_or_project: Konráð Jónsson (age 12 in 1996)
+title: Personal homepage (and planned Simpsons fan page)
+url_original: http://www.treknet.is/konni
+url_archived:
+country_or_territory: Iceland
+connection_basis: author-residence | local-hosting
+medium: website
+activity_type: personal-expression
+operator_type: individual
+network_status: internet
+date_claimed: by August 1996 (existing); Simpsons page planned for September 1996
+date_type: inferred from contemporary press
+date_precision: month
+evidence:
+  - source_url: https://timarit.is/page/2944009
+    source_type: contemporary newspaper article (Dagblaðið Vísir - DV, 17 August 1996)
+    observed_date: 1996-08-17
+    supports: Names Konráð Jónsson (12 years old) as designing a personal homepage at http://www.treknet.is/konni; describes him as advanced in homepage creation and other Internet activity; notes he is making a Simpsons homepage for fun and plans to put it up in early September upon return from Holland; quotes him on the need for an Icelandic Simpsons page
+    grade: B
+author_attribution: Konráð Jónsson (named in press)
+language: Icelandic
+notes: Contemporary press evidence of ordinary (young) individual personal expression on local ISP Treknet.is by mid-1996. No archive capture of the URL located in open IA searches. Strengthens evidence of personal homepage publishing outside university hosting.
+uncertainties: Exact creation date before August 1996; surviving content or capture; whether the page was purely personal or included fan material; later fate of the site or author.
+researcher: AGENT-Grok-Automation
+last_checked: 2027-01-02
+```
+
+## 2027-01-02 session update (Track A)
+
+Searched for additional early personal/~user pages and contemporary press mentions. Located strong lead IS-04: Konráð Jónsson (12) personal homepage at http://www.treknet.is/konni, documented in Dagblaðið Vísir 17 August 1996 article on his Internet skills and Simpsons page plans. Grade B contemporary newspaper evidence. Treknet.is confirmed as 1996 ISP offering personal hosting (other paths like /saemund with 1997 IA capture of forum). No new ~user captures on hi.is beyond known ones. No archive capture of /konni located. No status promotions. No article-data (press lead only; no surviving artefact).
+
 ## Gaps and next leads
 
 - Systematic CDX/search for additional ~user paths on hi.is, raunvis.hi.is and other early .is hosts (1996–97).
@@ -102,6 +138,7 @@ last_checked: 2026-12-23
 - Contemporary 1995–96 Icelandic newspaper mentions of individual homepages.
 - Original 1995 artefacts or server logs for Björn Bjarnason / Miðheimar.
 - Student (vs faculty) pages.
+- Archive captures or further mentions of treknet.is personal pages (e.g. /konni, /saemund).
 
 ## Bibliography / evidence log
 
@@ -110,5 +147,7 @@ last_checked: 2026-12-23
 - University of Iceland hi.is 30th-anniversary account.
 - ISNIC / Ský institutional histories.
 - Vefsafn description (Landsbókasafn).
+- Dagblaðið Vísir - DV, 17 August 1996 (Konráð Jónsson article): https://timarit.is/page/2944009
+- Internet Archive capture of treknet.is/saemund forum (1997): https://web.archive.org/web/19970614222655/http://www.treknet.is/saemund/wwwboard/wwwboard.htm
 
 **Researcher note:** research/iceland.md restored and expanded 2026-12-23 after prior placeholder overwrite. Prior longer network chronology sections (UUCP maps, ICEUUG reports, etc.) exist in commit 2c0daa33 and earlier; they remain available in history and can be re-merged if needed. Focus of this update is the verified 1996 personal pages.
